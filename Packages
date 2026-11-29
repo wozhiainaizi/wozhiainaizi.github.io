@@ -4068,6 +4068,42 @@ Description: 在Filza内的.deb/.ipa/.tipa安装包长按可规范命名。
 Name: Filza Rename
 Author: crctdd
 
+Package: com.crctdd.ios27animation
+Architecture: iphoneos-arm64e
+Version: 0.1.2
+Section: 红尘琐事
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/com.crctdd.ios27animation_0.1.2_iphoneos-arm64e.deb
+Size: 40196
+MD5sum: f7370e515da983d1cb430fe5280616e3
+SHA1: 4119d6fb77825cb6631a52cd8bb5382331fb9073
+SHA256: 5ed881d3e60c2c2e29b19f00df33318741dd2a9a3b7452cfaa178684818532b4
+SHA512: 29ff4593bc661aaa561f584a87b87d8a0e70f2819d31a266d37c0f879719bebcb4db2b8b12507bd7c02d781abc669af2c79270587dd8d901d7a4505530bdcd14
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Name: iOS27 Animation
+Author: crctdd
+
+Package: com.crctdd.ios27animation
+Architecture: iphoneos-arm64e
+Version: 0.1.3
+Section: 红尘琐事
+Maintainer: crctdd
+Installed-Size: 272
+Depends: mobilesubstrate, firmware (>= 15.0)
+Conflicts: com.bazik1337.ios2627anims, com.bazik.codexgenie27, com.bazik.genie27
+Filename: debs/com.crctdd.ios27animation_0.1.3_iphoneos-arm64e.deb
+Size: 40292
+MD5sum: ac20f30e938f19aa4a8ffb9f650b3c2d
+SHA1: dc254435195e825655c363a44c19219d1b7730e5
+SHA256: a15286c8bfa8c978aa876986fb5d6981aa247a5a9fbaed3b95514f2a14792ad2
+SHA512: d7ab149d99b64e26bb509058e67f8324268d22541e702e2164e4012891fc34b8ec303050ee7d03bc0c73c6b3a1da13c3d87205a675d3af55c9b695386f752edd
+Description: iOS27过渡动画；无设置项。(支持iOS 15-17)
+Name: iOS27 Animation
+Author: crctdd
+
 Package: com.crctdd.mobileslideshowhook
 Architecture: iphoneos-arm64e
 Version: 0.0.5
@@ -4716,6 +4752,25 @@ Icon: https://TrollStoreX.Github.io/sileodepiction/FontChange/icon.png
 
 Package: com.nan.bindfs
 Architecture: iphoneos-arm64e
+Version: 0.6.0
+Section: 红尘琐事
+Maintainer: 无尽伤痛都锁进黑夜 & zhaonan
+Depends: coreutils, sed, plutil, firmware (>> 14.0)
+Conflicts: mobilesubstrate (= 999)
+Filename: debs/com.nan.bindfs_0.6.0_iphoneos-arm64e.deb
+Size: 13136
+MD5sum: 472ca315563a113ea561dfed0a9cb540
+SHA1: 8462765c0264f7e33dd3d514319783dba4418fe4
+SHA256: 3741205cbdcb1def4ece24284c73c438af6a1c763696139cc187b5cb23230cab
+SHA512: e33cb489e9559fc74ade2e45fbfb3b84d69c3598e7043901ed95094e0af7b50dc821433b43babf3d7285248427c86611a588278eed8e35bd65432e40492d7817
+Description: 以 bindfs 挂载文件夹的 cli 工具
+Name: mount_bindfs (Dopamine)
+Author: 无尽伤痛都锁进黑夜 & zhaonan
+SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.json
+Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
+
+Package: com.nan.bindfs
+Architecture: iphoneos-arm64e
 Version: 0.7.3
 Section: 红尘琐事
 Maintainer: 无尽伤痛都锁进黑夜 & Grok & zhaonan
@@ -4727,6 +4782,25 @@ MD5sum: b2f1e5e9d08309e86bf4752b001680e2
 SHA1: 4a484674eed7b5dc36dd05f98f346dcb4831087e
 SHA256: 43c67efff3e611a64e4c9152bccb68ddbf00d1b53d026b26b6fbdc81c8cce2a5
 SHA512: 9ce188264c3e42977308d385eb1c04bbc23853635b92f82c73e0f5dd52f4550055a87bb7533e501bfe02e4a8dc6bb870111f07cf689c1a498bfd06814b66f090
+Description: bindfs 挂载工具
+Name: mount_bindfs
+Author: 无尽伤痛都锁进黑夜 & Grok & zhaonan
+SileoDepiction: https://invalidunit.github.io/sileodepiction/com.nan.bindfs/js.json
+Icon: https://invalidunit.github.io/sileodepiction/default/image_terminal.png
+
+Package: com.nan.bindfs
+Architecture: iphoneos-arm64e
+Version: 0.7.4
+Section: 红尘琐事
+Maintainer: 无尽伤痛都锁进黑夜 & Grok & zhaonan
+Depends: firmware (>> 14.0), preferenceloader
+Conflicts: mobilesubstrate (= 999)
+Filename: debs/com.nan.bindfs_0.7.4_iphoneos-arm64e.deb
+Size: 51068
+MD5sum: ee765fb96489dd6c01300de146d6b5b2
+SHA1: 1a03d3a72dfad916ceb2ceae4c65292e22d78261
+SHA256: abc1d631d841ddfe8072f21e4311ddc22e293aed7d8cd2f3602ddf7bde9232df
+SHA512: b656c50258d6e4d9b6cf306d8817ea773c9c0f28e27fc67700450ad26329c930c3066b6475a86b9601dcb17f6ea5e06bdf7a94849ae7dbadc1cd4d3c775224ff
 Description: bindfs 挂载工具
 Name: mount_bindfs
 Author: 无尽伤痛都锁进黑夜 & Grok & zhaonan
