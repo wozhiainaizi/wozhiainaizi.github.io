@@ -5746,6 +5746,60 @@ Description: 让支付宝「碰一碰」唤起你指定的第二个支付宝客�
 Name: Alipay2NFC 碰一碰转接
 Author: Junhong
 
+Package: im.mjh.appbuyer
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Section: 红尘琐事
+Maintainer: Junhong
+Filename: debs/im.mjh.appbuyer_1.0.1_iphoneos-arm64e.deb
+Size: 795408
+MD5sum: 4a25480fb3ca162d0e9431ec55bccdbd
+SHA1: 32ad09a4ffa64e755d9b7d628cc41d5ae8d961c4
+SHA256: 5d08a8fdf492f933043e26d0a3ad114d21d47e2981b100c6d238b1909ae2f406
+SHA512: 66e19699439673bfc54af264776d1b8eedbab7cb1024b3ef4c6b1df59c201611f47c4d979ef293ed95f7f11abc8258e38992b1433bc5d33da5a4e7229c3d2d75
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：iOS 16.3 roothide，iOS 26 roothide
+  再次重申：
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+Name: AppBuyer
+Author: Junhong
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+
+Package: im.mjh.appbuyer
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: 红尘琐事
+Maintainer: Junhong
+Filename: debs/im.mjh.appbuyer_1.0.2_iphoneos-arm64e.deb
+Size: 889620
+MD5sum: 7028ca671508ed99f2d346f579de0cd1
+SHA1: e73989e7d2f50910e35af5d34e3a429d3e70db03
+SHA256: 491934a97bdd2d86e5afbf5cdefd069641f43d1f0f9c63a24af80ef1050d7139
+SHA512: a51cbbab52ebeb18e5cbf5672cf2785c0c02cbada3c2eacc31d2e216386bf05a00a4a19883485f5a1fedafbf5086963e41dead203b023a06aa0200b9c0c43ef3
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+  在旧版本 iOS 上强制购买/安装高系统要求的 app，支持自定义系统版本。入口在 app store 点击/长按头像，右上角 Appbuyer 按钮。
+  下载  分为三种模式：
+  1. 自动下载兼容模式：购买后，自动尝试下载兼容旧版本的 App。
+  2. 仅入库模式：只购买，不下载 App。
+  3. 强制下载最新版模式：强制下载最新版 App，但一般会提示需要更新系统，这个情况下安装的 app 不能用，可以尝试借助改系统版本号的插件配合使用，我没尝试，不一定成功，不能用是正常情况，能用才是不正常情况，不要因为这个反馈问题。
+  下载 App 测试环境：
+  iOS 16.3 roothide，iOS 26 roothide
+  再次重申
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  低系统安装不了高版本 app！！！
+  新增长按“获取”按钮快速选择模式。
+Name: AppBuyer
+Author: Junhong
+icon: https://huayuarc.github.io/icon/appstoretroller.png
+
 Package: iya.banana.hide2less.compat
 Architecture: iphoneos-arm64
 Version: 0.1.0
