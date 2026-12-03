@@ -5272,6 +5272,25 @@ Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 0.8.3
+Section: 红尘琐事
+Maintainer: Tsangbaby
+Installed-Size: 3024
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/com.tsangbaby.galaxy_0.8.3_iphoneos-arm64e.deb
+Size: 674064
+MD5sum: b6962338bfa3432800465efc8e2b1890
+SHA1: a434e47de03905712bbebff09f900be4a79a1bb9
+SHA256: 90f6e4f710fa491881157f24730326ee129e0ff7bf7952288b2b3e02263c1f9c
+SHA512: a1b5723ab6aca9c0bc5754ac36cf05830bffb31f46a9a247eb3bc8ddd176e05ff60f7ccbe7273d3894788ea2c5bb339dee932cafa3e9c6a644989597550b8458
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
 Package: com.tsangbaby.pulloverx
 Architecture: iphoneos-arm64e
 Version: 2.0.5
@@ -5630,6 +5649,26 @@ MD5sum: 5e5d303e957acd00da353ff4b7503064
 SHA1: 5bcca16e00b53f3f8052934c0b5962bb3b1d7998
 SHA256: b9ef48c94ac4fa5ebad5a0a279e1cb008fba06f6872d13d6d617e9890e9f3762
 SHA512: e84ced2a4e78a4c4796a674ee4c7690a9ead8cae0e5d0a396681c158e2b3a81eb604347e7b2df7a5649d8ebe3c8eb6853d2139e0a208b8917d2784db494f584b
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64e
+Version: 1.5.2
+Section: 红尘琐事
+Maintainer: zhuifeng
+Installed-Size: 1420
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.zhuifeng.dateinfo_1.5.2_iphoneos-arm64e.deb
+Size: 258428
+MD5sum: e3466b643b6cbf895ce38e258226bbc0
+SHA1: e90260f44aa4bf9e67444bb2d3f867072d9fefff
+SHA256: 5314fdaebfe6d67383d592051d0b6904c15663acf383c231197f279e15022d75
+SHA512: c6852b9827ce606c3eabc3964a50e8d216da8e10fd6da6d95b8c453c260cf4bc34204926177f137655368f803890308baadaae17ae756f588316f6fda13251d2
 Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
 Name: 快捷时间胶囊
 Author: zhuifeng
