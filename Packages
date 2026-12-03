@@ -4928,6 +4928,25 @@ Description: 禁用拍照快门声音
 Name: 禁用拍照快门声音
 Author: Netskao
 
+Package: com.netskao.perfectgrabber
+Architecture: iphoneos-arm64e
+Version: 2.0
+Section: 红尘琐事
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.netskao.perfectgrabber_2.0_iphoneos-arm64e.deb
+Size: 228312
+MD5sum: dd26d06e4b60f0adc64749ca320008f4
+SHA1: 0d7bd6942d411fbffcb44e15436bc591f78bbe13
+SHA256: 73ead7e33c11167c552482e39ed98a8bfcb117bce73a360bf591756bbaa79075
+SHA512: 2e3ed8dd298d5b3ae505c14b0036d6b8bf514711678ca7cc01981384c675aeb056341b2f14f4c31d92c5fa49d40a7d4e2cfd1551db9e6fe3de423997927eaca2
+Description: 在游戏横屏状态下即可呼出
+Name: Ntonia-游戏便捷信息卡片
+Author: Ntonia
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+
 Package: com.ntm.batteryanalyzer
 Architecture: iphoneos-arm64e
 Version: 1.6.10
