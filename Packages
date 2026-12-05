@@ -1301,6 +1301,24 @@ Description: 优化并释放部分运行内存。(支持iOS 15-17)
 Name: MemTrim
 Author: crctdd
 
+Package: com.crctdd.memtrim
+Architecture: iphoneos-arm64e
+Version: 0.1.2
+Section: 本命法器
+Maintainer: crctdd
+Installed-Size: 1188
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.memtrim_0.1.2_iphoneos-arm64e.deb
+Size: 176808
+MD5sum: 68d1efe75cc2d31481443a2a70d60b43
+SHA1: 6a2952d84fb005c330a99c9067a0b6db6abe720c
+SHA256: a1cce038aaebd34dbc511046c87a4fc02e682de63edcda665adedb50b7bff8fc
+SHA512: 655597d539ade3233c4091868f9e153363a82b55af57c4cfcef9e3989268cb2475d374fec72d929b5370e743323d5bbd43924473b1d8ba3c42b48f774ffebc80
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Name: MemTrim
+Author: crctdd
+
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64e
 Version: 0.3.0
@@ -4962,6 +4980,25 @@ SHA256: 73ead7e33c11167c552482e39ed98a8bfcb117bce73a360bf591756bbaa79075
 SHA512: 2e3ed8dd298d5b3ae505c14b0036d6b8bf514711678ca7cc01981384c675aeb056341b2f14f4c31d92c5fa49d40a7d4e2cfd1551db9e6fe3de423997927eaca2
 Description: 在游戏横屏状态下即可呼出
 Name: Ntonia-游戏便捷信息卡片
+Author: Ntonia
+SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
+icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
+
+Package: com.netskao.perfectgrabber
+Architecture: iphoneos-arm64e
+Version: 3.0+roothide
+Section: 红尘琐事
+Maintainer: Ntonia
+Installed-Size: 1032
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.netskao.perfectgrabber_3.0_roothide_iphoneos-arm64e.deb
+Size: 228544
+MD5sum: 1211371bbefeb8c0a799ad0fc11ae349
+SHA1: 34a709fa53cec3e1052cef597628d20268969f64
+SHA256: f03c3a1fd4dd39308dc076341313a6837dc53bc49692b289f5006220aea5b279
+SHA512: e0fd2c88cd50d141a6e0fc5b7d7f226f7643f59f0807cb6e6b77f19040962b1e41c78d64e96b13fa4f43defa7dbc566c38fc8408aa92b73ff3513d9b176eb382
+Description: 游戏界面下拉通知栏感受震动呼出卡片，再次下拉展开播放控制
+Name: 游戏便捷卡片
 Author: Ntonia
 SileoDepiction: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/depiction/depiction.json
 icon: https://raw.githubusercontent.com/ytj291148207-design/Ntonia-GameCard/main/icon/NtoniaGameCard.png
