@@ -1319,6 +1319,24 @@ Description: 优化并释放部分运行内存。(支持iOS 15-17)
 Name: MemTrim
 Author: crctdd
 
+Package: com.crctdd.memtrim
+Architecture: iphoneos-arm64e
+Version: 0.1.3
+Section: 本命法器
+Maintainer: crctdd
+Installed-Size: 1208
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.memtrim_0.1.3_iphoneos-arm64e.deb
+Size: 182204
+MD5sum: 6d3ab1521ab218220e156d49419e265b
+SHA1: 90ea80a264dc76af6024e66ec8be2f2d11b35ad0
+SHA256: 522e5829b1d0ff9e2d8eb701e9b09ec9cd80cd65b6fa7e110afad5f605657dfc
+SHA512: 8df41b4e7556ea90b03375f348dfcb69f89d47d13b65580da81b664440cce95a50dfa5c50e57ece287f95bf34de44edbfa0d029893a434844c31fe0e5c81e03d
+Homepage: https://crctdd.github.io/repo/
+Description: 优化并释放部分运行内存。(支持iOS 15-17)
+Name: MemTrim
+Author: crctdd
+
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64e
 Version: 0.3.0
@@ -4177,6 +4195,23 @@ Description: Choicy白名单 (支持iOS 15-17 roothide)
 Name: Choicy-Whitelist
 Author: crctdd
 
+Package: com.crctdd.compass-hook
+Architecture: iphoneos-arm64e
+Version: 0.0.1
+Section: 红尘琐事
+Maintainer: crctdd
+Installed-Size: 296
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/com.crctdd.compass-hook_0.0.1_iphoneos-arm64e.deb
+Size: 68616
+MD5sum: 87e2bd1f9d21c4295a43fe159b6d8401
+SHA1: bd08641d2e645117030df94680df7b02c518c02b
+SHA256: a052e99e4a53b373f2ae4f77da8d212bea99f96b399c51fc5cd4f193cb0ffc53
+SHA512: 06264a69989ce1b20e01fd0121151901ea83e55083dcb9f8d146b94f651c3f4fd429e1b6cde211b470e3e64be4ec5afbd8cecf4cbf1df08ed2dbb6df7b6fe218
+Description: 让系统指南针重新显示经纬度和海拔，并增加精度、气压、磁偏角、日出日落等信息。(支持iOS 15-17)
+Name: compass-hook
+Author: crctdd
+
 Package: com.crctdd.disablecarrierpop
 Architecture: iphoneos-arm64e
 Version: 0.0.1
@@ -4360,6 +4395,26 @@ SHA512: 29132164a41628f075fd9a3fed636b970516d5b4c0c8092648fe266f6e8874cad09dc460
 Description: 锁屏时保持 WiFi 连接；热点无客户端时不自动关闭。无开关，安装即生效；
 Name: Fiona
 Author: doimty
+
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 0.1.43.3
+Section: 红尘琐事
+Maintainer: doimty
+Installed-Size: 864
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_0.1.43.3_iphoneos-arm64e.deb
+Size: 87180
+MD5sum: 290e936b63072a47f916f8a6fbdac2b1
+SHA1: 294378e91975d5b9e3d72aad1894a87cb1b19fad
+SHA256: 0f91cecc05b7d80e9e7ac6bf50f0cbba05d81640d4b3400c3ff58bda02922a29
+SHA512: 776650b3cb72bf6ad0ffde388bac9f931d30bdee5582db900c2a7c77d28a0e5a83efd0f665ae8f2791800116a8b3035e55dbf9afa7a788ef18e33d5c8c78bdab
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
 
 Package: com.doimty.vedette
 Architecture: iphoneos-arm64e
@@ -6621,4 +6676,23 @@ SHA512: 43b4589a22ad4c6abed73a1417d331a6936daf49707e3122e23e7b44fb42e57bc0f876d5
 Description: Icon Effects for SnowBoard
 Name: SnowBoard Icon Effects Extension
 Author: Spark
+
+Package: com.saoqiang.switchart
+Architecture: iphoneos-arm64e
+Version: 0.1.3-13
+Section: 红尘琐事
+Maintainer: Saoqiang
+Installed-Size: 624
+Depends: mobilesubstrate, preferenceloader, roothide, firmware (>= 15.0)
+Filename: debs/越狱开关隐隐根.deb
+Size: 225712
+MD5sum: c5065d71a51b4431262c3c1c9a54f201
+SHA1: 077a7084fbaa2e99561650077aa0a87aa8aa7d3b
+SHA256: 07f1aaa8abd5d0b712ced83869ef73ec6c5ca3e1fae64cc983586ed79d99637c
+SHA512: 8f21b82cb93983751b6dee87efc0040019babdc5fcecd5019ab3ce93e1dccb942a1e23384c62ce7e043f53dd26ded586ef15cfd9a8afa7cced6ea66ea85807e6
+Description: 全局 UISwitch 双层动态素材
+Name: 骚强动态开关
+Author: Saoqiang
+Icon: https://axs66.github.io/pro/icon/switchart.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/switchart/js.json
 
