@@ -4416,6 +4416,26 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
 Name: insulation
 Author: be-huge & doimty
 
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 0.1.43.5
+Section: 红尘琐事
+Maintainer: doimty
+Installed-Size: 916
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_0.1.43.5_iphoneos-arm64e.deb
+Size: 104198
+MD5sum: ca70dab0aeb23cd3847444a627b14a2e
+SHA1: 9c90e169091510c91dff9c6bdd370cb5a363c45a
+SHA256: a430d32cbddcad8e0c3a55f4dd4af425207cc78c8c913c3b9fdbce592cff95e7
+SHA512: 5a6df082112e8808c2c705e84aded1562c798280eecb5d32df03e43fcba6c7888e3737cb75c95ed629d74295c8ff877fa5b5cbdcd04771178c9a4c66170b6a5c
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
 Package: com.doimty.vedette
 Architecture: iphoneos-arm64e
 Version: 1.1.14-9
@@ -5495,6 +5515,25 @@ MD5sum: b6962338bfa3432800465efc8e2b1890
 SHA1: a434e47de03905712bbebff09f900be4a79a1bb9
 SHA256: 90f6e4f710fa491881157f24730326ee129e0ff7bf7952288b2b3e02263c1f9c
 SHA512: a1b5723ab6aca9c0bc5754ac36cf05830bffb31f46a9a247eb3bc8ddd176e05ff60f7ccbe7273d3894788ea2c5bb339dee932cafa3e9c6a644989597550b8458
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 0.9.15
+Section: 红尘琐事
+Maintainer: Tsangbaby
+Installed-Size: 3040
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/com.tsangbaby.galaxy_0.9.15_iphoneos-arm64e.deb
+Size: 733716
+MD5sum: 1248a5e63ea0541cce54bb1c67118f7f
+SHA1: 8e905310d26d4685ff47560309ca1a716cf4ee8e
+SHA256: 6d5d7e105ab30cd857e1b0489d5e3ed04548fb428cc46221f2441147624810d8
+SHA512: 5b985a7ea7e099522925a3c5b9692a54c991bb4bafa047ab345bc1411bbf4bc1a5a2a6aa28d3f4693159da7cde22751447a07e27039e2efff517c758d6ee7b38
 Description: Independent circular app launcher for iOS 15 and later.
 Name: Galaxy
 Author: Tsangbaby
