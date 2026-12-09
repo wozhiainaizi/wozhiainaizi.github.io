@@ -140,6 +140,29 @@ Author: CoolStar and contributors
 Icon: https://apt.002599.xyz/web/icon/org.coolstar.libhooker.png
 SileoDepiction: https://apt.002599.xyz/web/org.coolstar.libhooker
 
+Package: org.coolstar.libhooker
+Architecture: iphoneos-arm64e
+Version: 1.6.9-36
+Priority: optional
+Section: 初入仙途
+Maintainer: Doimty
+Installed-Size: 648
+Provides: ellekit (= 1.2-3), mobilesubstrate (= 99)
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide
+Conflicts: ellekit, mobilesubstrate, com.ex.substitute, science.xnu.substitute, com.saurik.substrate.safemode
+Replaces: ellekit, mobilesubstrate, com.ex.libsubstitute
+Filename: debs/org.coolstar.libhooker_1.6.9-36_iphoneos-arm64e.deb
+Size: 54942
+MD5sum: 7fc878e2155772d653aa6e902faf1b44
+SHA1: 2f830f137a66e631a72c2b515f567c5d9ac59bb1
+SHA256: 42c84cd4c37b526863332c436fae1e7cd1cf9a9faecc5a24e10bc58c1f99042e
+SHA512: 056585a983aaf30c6d204d340f8b5fff3638cc7616d121413c8f8e38bd102caf192f9707b2b4bd7fd926f8d972fee5c3a0b64839ceee8ef72c27bc2325808930
+Description: libhooker engine, tweak loader and safe mode for iOS 15+ roothide
+Name: libhooker
+Author: CoolStar (libhooker), Doimty (roothide port)
+Icon: https://doimty.github.io/icons/org.coolstar.libhooker.png
+Depiction: https://doimty.github.io/depictions/org.coolstar.libhooker/
+
 Package: com.jontelang.snapper3
 Architecture: iphoneos-arm64e
 Version: 1.2.1
@@ -4436,6 +4459,26 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
 Name: insulation
 Author: be-huge & doimty
 
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 0.1.43.6
+Section: 红尘琐事
+Maintainer: doimty
+Installed-Size: 916
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_0.1.43.6_iphoneos-arm64e.deb
+Size: 104898
+MD5sum: 7ee992db5a14c5c8dcaa0c28e4578ce1
+SHA1: ad02828231f924ee5120a516347e4e277023d80e
+SHA256: 8f58ae91259974f1ee0ca1e7d6bfcc1972e362269fce822818c8c38f5abe029e
+SHA512: 447ffacc7b6c335adc3fbadb1d2fe0ef5352f8b98bc3b9fcdf658474144b03782514ae6adef88b89795feb380d2ea9d3cfa0003e3bb71ebfc4bd8ba69608e3b6
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
 Package: com.doimty.vedette
 Architecture: iphoneos-arm64e
 Version: 1.1.14-9
@@ -5540,6 +5583,25 @@ Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 0.9.17
+Section: 红尘琐事
+Maintainer: Tsangbaby
+Installed-Size: 3072
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/com.tsangbaby.galaxy_0.9.17_iphoneos-arm64e.deb
+Size: 742608
+MD5sum: fa8ef62195fc7098ce8aa672e6ef3835
+SHA1: 75c1bea84407b919b585bbbabde0dd293a524464
+SHA256: 7f91aa900d9d803160019321bf53d033024146a3fcdc2a2cfd090c05928e9c0c
+SHA512: af05136fe2e929d5cd1d4e3b19ada1dfc16777a11d5b825eb44201a692d04b5b216057ee14a1f92b31bd0d9c68fd1599eceaf22a986ae9ed6fb8679f48206de9
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
 Package: com.tsangbaby.pulloverx
 Architecture: iphoneos-arm64e
 Version: 2.0.5
@@ -6298,6 +6360,25 @@ Name: OneSettings
 Sponsor: sini921
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/onesettings/js.json
 icon: https://sini921.github.io/repo/sileodepiction/icon/onesett.png
+
+Package: org.coolstar.libhooker-configurator
+Architecture: iphoneos-arm64e
+Version: 1.6.0
+Priority: optional
+Section: 红尘琐事
+Maintainer: Doimty
+Depends: firmware (>= 15.0), firmware (<< 18.0), roothide, org.coolstar.libhooker (>= 1.6.9-36)
+Filename: debs/org.coolstar.libhooker-configurator_1.6.0_iphoneos-arm64e.deb
+Size: 547760
+MD5sum: 6b381894cfeed9f130791664bc528874
+SHA1: 90058d6d6ae8192e73f0650e191b4a39ada4545b
+SHA256: a9ff24def378033236db6d6f920523ef7d44a5617998ecb30cb9eba7d609b0c5
+SHA512: 61a485479085186343fa1b04b92f96ba1201385b2103f3c56a0883975af4260b751896a10ab56e1302b3949c36ac429721acd219e95d39487fae9852d342a61c
+Description: Optional process and tweak configuration for libhooker on RootHide Procursus.
+ This product includes software developed by CoolStar.
+ Licensed for the Procursus bootstrap only.
+Name: libhooker Configurator
+Author: CoolStar (libhooker Configurator), Doimty (roothide port)
 
 Package: org.coolstar.sileo
 Architecture: iphoneos-arm64e
