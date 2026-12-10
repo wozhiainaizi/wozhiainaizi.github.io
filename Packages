@@ -6007,6 +6007,46 @@ Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
 SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
 Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
 
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64e
+Version: 1.5.6
+Section: 红尘琐事
+Maintainer: zhuifeng
+Installed-Size: 1688
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.zhuifeng.dateinfo_1.5.6_iphoneos-arm64e.deb
+Size: 284564
+MD5sum: 95ffcbe2ffdacedee5a3d050e7867297
+SHA1: 406d337ef9d6cb2bf2df24a29646e6f83c184b81
+SHA256: b1daa2969de34b61e1837d93c92b2c248de917b81cd6b4a7ef2eecb8aecb0b0c
+SHA512: 7dc658b3fe781292c4b0caac72cccbf19c7bad65cba9a10b6d3d38a1b33be912b9141d2dcb2378f9198bbeb0420bc57ee4acf45946a6b3bd3d69b9571359dae0
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
+Package: com.zhuifeng.dateinfo
+Architecture: iphoneos-arm64e
+Version: 1.5.7
+Section: 红尘琐事
+Maintainer: zhuifeng
+Installed-Size: 1888
+Depends: firmware (>= 15.0), mobilesubstrate | ellekit, preferenceloader
+Filename: debs/com.zhuifeng.dateinfo_1.5.7_iphoneos-arm64e.deb
+Size: 301476
+MD5sum: 07f0d9c09106c259c3b1d4cbd9d27acc
+SHA1: af50f4242b4c1ebf763facb21d0baf620761f771
+SHA256: cedbd17ff377ec7bd8a52b5c90139aa9459c2d32acf4c5a60646d6aafd17bd8b
+SHA512: 082d963f4c72a37ab02586cfb61a0dbb94177221a6c2a82ee58d1de2bbcf6c5271c31da04027e1176111b53de0ca29a481c33ffe68114a39b3fad0f7dda82298
+Description: 轻点状态栏时间，展开带尖角的胶囊显示日期、星期、时分秒与实时网速，状态栏本身一个像素都不改动。
+Name: 快捷时间胶囊
+Author: zhuifeng
+Icon: https://temple002.github.io/zhuifeng/depictions/dateinfo/icon.png
+SileoDepiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.json
+Depiction: https://temple002.github.io/zhuifeng/depictions/dateinfo.html
+
 Package: com.zqbb.savephotos
 Architecture: iphoneos-arm64e
 Version: 1.1-1
