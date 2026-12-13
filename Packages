@@ -4500,6 +4500,27 @@ Description: 解除温控，一切从简即可。支持命令行切换模式：i
 Name: insulation
 Author: be-huge & doimty
 
+Package: com.doimty.insulation
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: 红尘琐事
+Maintainer: doimty
+Installed-Size: 968
+Provides: com.be-huge.insulation
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader
+Recommends: com.opa334.ccsupport
+Conflicts: com.be-huge.insulation
+Replaces: com.be-huge.insulation
+Filename: debs/com.doimty.insulation_1.0.0_iphoneos-arm64e.deb
+Size: 116624
+MD5sum: 37f8b8d7e66a17f48e12f30aa71124c5
+SHA1: a4217ca513974bf6094b13506f1a4f8adf4ae279
+SHA256: be396e1a72cb6f37fb1bd3c0c7e7fb759da7950b31b468838ed7ffe67185ca0d
+SHA512: f45d9a5581da8fb4ef515d22cefd9ea928e4a79688dcb5871694e8429b7ba2b7d105f799140b08f8ef6603c689868fd0fd004647415be794b227ec718fb8c774
+Description: 解除温控，一切从简即可。支持命令行切换模式：ins off（原生温控）/ ins low（低功耗）/ ins max（全性能）/ ins status（查看当前模式）
+Name: insulation
+Author: be-huge & doimty
+
 Package: com.doimty.vedette
 Architecture: iphoneos-arm64e
 Version: 1.1.14-9
@@ -5821,6 +5842,52 @@ MD5sum: af79e56b2e62136dc71ab12135e6b37e
 SHA1: 5c8be99dff7fd4fe6e867ada38cd4f4fb0ec7f16
 SHA256: eef9e9dc41f7ed74b28022d8d7ba9be54a2e5f0beaffef4d3fe1dfb46e5fc804
 SHA512: 7a29a0ea811dc6c1777888081c38cfcf9790cf4717235bff6d0a1f1fbe7e8e4c72f3070863d3946c93532f8bc2ef2469717628b25f2d279d5af2efdcd32c3a81
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64e
+Version: 2.5.8
+Priority: optional
+Section: 红尘琐事
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: debs/com.tsangbaby.pulloverx_2.5.8_iphoneos-arm64e.deb
+Size: 744164
+MD5sum: b2165d50a1d64266c2ebe6400e65478c
+SHA1: e469e5991c6c8d89aafa55753b24d5b1c98904e5
+SHA256: c5a5d85795908d0278cd86f6934537eb88868b2b0fb7f560ef2a2eedd3b7c789
+SHA512: 14b2f9e6b985799060b37b8e35cc2b29eee6e041942d2c183790fbd380a2ed63df55dbbeaeb62e85c35d741547ee59ca744771258e332c4b97fef95b9ab18b51
+Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
+Name: PullOver X
+Author: Tsangbaby
+dev: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Pullover-X.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/depiction.json
+Depiction: https://tsangbaby.github.io/depictions/com.tsangbaby.pulloverx/
+
+Package: com.tsangbaby.pulloverx
+Architecture: iphoneos-arm64e
+Version: 2.5.9
+Priority: optional
+Section: 红尘琐事
+Maintainer: Tsangbaby
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Replaces: com.mlgm.pulloverx, com.dao.pulloverpro, com.c1d3r.pulloverpro
+Filename: debs/com.tsangbaby.pulloverx_2.5.9_iphoneos-arm64e.deb
+Size: 744376
+MD5sum: 87722ac69c330ca522986aea10ad029c
+SHA1: 762867f5e5911201f6572f38e94341c0d21fb595
+SHA256: 39c864e39089dfdf5ffc4fdc4683c0df8dc2736b79c462df2fa82d9d23a25f5e
+SHA512: e0db6045c276806d2987cba358bf2af8accfad0232f331e3f0be098ec5ed1799f3ceec81b0a8961118c7cd3c51d31495203ddb3f712f7bdb0b5fbb0a39e04d69
 Description: 悬浮多任务窗口工具，基于 Pullover Pro 进行修改
 Name: PullOver X
 Author: Tsangbaby
