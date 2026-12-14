@@ -6842,6 +6842,47 @@ Icon: https://repo.cypwn.xyz/packages/AnxieTea-Rootless/icon.png
 Name: AnxieTea
 Author: AADiOS
 
+Package: xyz.cypwn.k2gecamen
+Architecture: iphoneos-arm64
+Version: 1.1.3k
+Section: 红尘琐事
+Maintainer: CyPwn
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Conflicts: com.m4fn3.k2gecamen
+Filename: debs/xyz.cypwn.k2gecamen_1.1.3k_iphoneos-arm64.deb
+Size: 4979176
+MD5sum: ea99b65a1c21ad1d01fd54a83faac809
+SHA1: 112c6240f66c42a207643e4860d55b5976171b34
+SHA256: 6a1b26ad1e9560700237e027a55ac2db9ada5e52ee3283c641a2e9b8fe69bafb
+SHA512: ea271fed2408cbf6096b8762df244e61496a6ba1fd0957612eab972a65b5afbdffd4f12ed63758c0ae70c91bba1de8fc1d09830945bb3892d41a651a17861b3d
+Description: Capture moments with photos, videos, and audio in the background with ease.
+Depiction: https://repo.cypwn.xyz/depiction/3727
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3727
+Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
+Name: K2gecamen
+Author: mafu
+
+Package: xyz.cypwn.k2gecamen
+Architecture: iphoneos-arm64e
+Version: 1.1.3k
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Conflicts: com.m4fn3.k2gecamen
+Filename: debs/xyz.cypwn.k2gecamen_1.1.3k_iphoneos-arm64e.deb
+Size: 10028110
+MD5sum: f32f276d439c8a9a16ecac34b111771c
+SHA1: a52587b87d7f46db15ccc353ed43e9dfbf504dbb
+SHA256: e72d24f9c4f6a81d49eb6f7bcaca32e3743f295dd4a27a0cf13605d8f93aabda
+SHA512: 6263112e13426056745a298b97b2c219ff9a68f89a4a06eb827d7a6c6f8c10904195713f8293be83c55caebf90b58290996ae868ee870ab1341d333ecdbd1379
+Description: Capture moments with photos, videos, and audio in the background with ease.
+Depiction: https://repo.cypwn.xyz/depiction/3727
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3727
+Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
+Name: K2gecamen
+Author: mafu
+
 Package: com.sini921.cursorpro
 Architecture: iphoneos-arm64e
 Version: 0.0.1-4
