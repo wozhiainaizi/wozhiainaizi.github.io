@@ -3807,26 +3807,6 @@ Description: Keeps 4K output but cuts encoder/disk load: 28 Mbps instead of 50 M
 Name: ScreenRecord4K60 Optimized
 Author: Local
 
-Package: xyz.cypwn.senri
-Architecture: iphoneos-arm64e
-Version: 1.1-1
-Section: 红尘琐事
-Maintainer: CyPwn
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common (>= 1.17)
-Filename: debs/Senri汉化_xyz.cypwn.senri_1.1-1_iphoneos-arm64e.deb
-Size: 236216
-MD5sum: a3e851bd19f88d359d52e980022d0586
-SHA1: 2080f3310eaa554783759c0efc61aa8dc49333cf
-SHA256: c8ec4393be0b5aa4b1db3c56c5f33c85a7f10505f330a4d3ea9064b49bb9063d
-SHA512: 4abd1dbd856d1dd94c4095230ae654d0207d7efa9155a92d43fd74ea8879469ec0a8a7c3b544c04a9638a784cb78853ef650253e312d87993aa0314b6fb7b191
-Description: 自动记录系统通知与附件，再也不怕错过任何通知。
-Depiction: https://repo.cypwn.xyz/depiction/1863
-SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/1863
-Author: Antoine
-Name: Senri 通知记录
-Icon: https://img.chariz.cloud/icon/senri/icon@3x.png
-
 Package: com.susudear.sharingdalertwatchdog
 Architecture: iphoneos-arm64e
 Version: 1.0.8
