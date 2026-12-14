@@ -8,8 +8,8 @@ Components: main
 Description: 暗影大人 的越狱软件源
 Support: https://wozhiainaizi.github.io/
 MD5Sum:
- b91785d9f92111f35a027f509b238af2  330512 Packages
- 54a4056d6994354d14f718d1a6f1a150  116699 Packages.gz
+ fbbf8c62291c29d96928bc2554f41a31  329710 Packages
+ 1692c5756229e26c54c620a432c70a6b  116409 Packages.gz
 SHA256:
- 5ec5feaef91f08add26c7f99f4e1b7838705d47d72e68d1265fb9e1aaf0aa152  330512 Packages
- 95f30a448ebf9af1002abb3256bf7ff24f01ee3f72bd9138548302b9dc20fa1c  116699 Packages.gz
+ 87e3875791602bc7eb4913cf807d1d0e9a5e114cc5b5962cf1a51c9fc765dd6b  329710 Packages
+ 5cb147a31bc9356c2a032f27fbf4ddc3dd2b8154fb5c764f2e8eaef92dad638b  116409 Packages.gz
