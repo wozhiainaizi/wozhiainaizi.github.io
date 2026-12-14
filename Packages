@@ -6901,6 +6901,26 @@ Icon: https://repo.cypwn.xyz/packages/DumpDecrypter-Rootless/icon.png
 Name: DumpDecrypter
 Author: Netskao
 
+Package: xyz.cypwn.instantcamera
+Architecture: iphoneos-arm64e
+Version: 1.1.1
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: dev.theos.orion (>= 1.0.0), firmware (>= 15.0), com.ginsu.comet
+Filename: debs/xyz.cypwn.instantcamera_1.1.1_iphoneos-arm64e.deb
+Size: 113620
+MD5sum: 0a768dc7eec04cac8f00e9ce5ddf6d66
+SHA1: 019042abfa291ef9dc978e31074eda3b7d121ff0
+SHA256: 77b9b8082d4fcdc42a808e73befbea50ae3cc1468a8d103b1d76c6b94ef24fe2
+SHA512: 725773f850e7151cb3169ef1aee26ae447b46fd207282fabfdd80f6267da54e6d86bcb595515c756437540e2773cc67857b28d06e8b847d6818fd517792d57ba
+Description: Capture photos instantly using the LS button
+Depiction: https://repo.cypwn.xyz/depiction/1490
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/1490
+Name: InstantCamera
+Author: sourcelocation
+Icon: https://media.havoc.app/64a18e1be9bc2a657c8b1d6f
+
 Package: xyz.cypwn.k2gecamen
 Architecture: iphoneos-arm64
 Version: 1.1.3k
@@ -6941,6 +6961,129 @@ SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3727
 Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
 Name: K2gecamen
 Author: mafu
+
+Package: xyz.cypwn.k2geisland
+Architecture: iphoneos-arm64e
+Version: 1.2.0k
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.k2geisland
+Filename: debs/xyz.cypwn.k2geisland_1.2.0k_iphoneos-arm64e.deb
+Size: 10161458
+MD5sum: b3fa7a234a6deed954fd7dbe76b0a958
+SHA1: 3017bed2e7c9985a2484c2fcf8e97e7dfc2af4ab
+SHA256: 0e078c1cfb496f7b00ab60412fbe53544731464f21ddfc0a0793191d3b9e00ff
+SHA512: 112b360839dd3adf3fa73fa5a9123b447dc604a26ba38ef2f155fe839755fd46a81b3eec8e5dd4fbc10a37b055e516f36cf38b2a63e570efd1775f4128fc2fbd
+Description: Terrible dynamic island tweak. Not worth a cent. Only works with dynamic island native devices.
+Depiction: https://repo.cypwn.xyz/depiction/3725
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3725
+Icon: https://repo.cypwn.xyz/packages/K2geIsland-Rootless/icon.png
+Name: K2geIsland
+Author: mafu
+
+Package: xyz.cypwn.lightshield
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: preferenceloader, com.opa334.libsandy, firmware (>= 15.0)
+Conflicts: cc.forcequit.lightshield
+Filename: debs/xyz.cypwn.lightshield_1.0.0_iphoneos-arm64e.deb
+Size: 23846
+MD5sum: 1fd3309f5c44185722af72ab00ff8622
+SHA1: 299c5f3987398fbc3906aa1cd2e7d69f9727cbb3
+SHA256: b41c5e58a78a2f42ae2b4dd7b904a5a4320ea9f9b8d3072707e955d83654c9c0
+SHA512: aa7de5074edd98e838d092ddb54aefc22954658be349bd6dc7893eea8bb59854959f3f4caa674e9d888e7f62e2add6cb9c4e018c4e3882c71cdf10d2c8bda874
+Description: A tweak used to mitigate Coruna and DarkSword attacks. This is a lightweight security tool for jailbroken iOS (15 and above), designed as an alternative to the system’s Lockdown Mode. It reduces the risk of exploits (such as Coruna and DarkSword) by disabling WebKit’s JavaScript JIT compilation, thereby improving the overall security of browsers and apps.
+Depiction: https://repo.cypwn.xyz/depiction/3517
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3517
+Icon: https://repo.cypwn.xyz/packages/Lightshield-Rootless/icon.png
+Name: Lightshield
+Author: Taj C (forcequit)
+
+Package: xyz.cypwn.lynxtwo
+Architecture: iphoneos-arm64e
+Version: 2.5.4
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common
+Filename: debs/xyz.cypwn.lynxtwo_2.5.4_iphoneos-arm64e.deb
+Size: 1717282
+MD5sum: 25283492afc0b5f82a0c72a5ae362510
+SHA1: ca77e75a7d55440a8dca6d2819203b44c9311bc4
+SHA256: e005e602993404069f41b8dbe010da342621535266e84bd4ee2b670d9c2cfca1
+SHA512: 499a31345f54ba12f83d8cae0b19d4f2cecbd21ca05e379eaf52f9de74e45417d536d8a6a8895913f825a4f55761a37c19a9e3607a9581a5a6e74fa9994308c6
+Description: Ultimate iDevice Customization for iOS 14, 15 & 16
+Depiction: https://repo.cypwn.xyz/depiction/2977
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/2977
+Icon: https://repo.cypwn.xyz/packages/Lynx2-Rootless/icon.png
+Name: Lynx 2
+Author: MTAC
+
+Package: xyz.cypwn.lynxtwolocalizations
+Architecture: iphoneos-arm64e
+Version: 2.5
+Section: 红尘琐事
+Maintainer: CyPwn
+Installed-Size: 1064
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: xyz.cypwn.lynxtwo
+Filename: debs/xyz.cypwn.lynxtwolocalizations_2.5_iphoneos-arm64e.deb
+Size: 134936
+MD5sum: 278e22cf4d85094fc525d06fd2305c97
+SHA1: be1128ce3c85db931f6002449e9787f3d4788874
+SHA256: c1432b9a1de7cf7b11984030c559f732345d8039c8a45e970116ca92179c4518
+SHA512: 94d66d6d4e4c2080e2b75ad59d42818b8df689bc80aeb834ec1c92fcfbe1425390743c7376819b3a40f92932534cffd618d7b9f075e3862cf9113cd3359a3f06
+Description: Localization support for Lynx 2
+Depiction: https://repo.cypwn.xyz/depiction/3137
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3137
+Icon: https://repo.cypwn.xyz/packages/Lynx2Localizations-Rootless/icon.png
+Name: Lynx 2 Localizations
+Author: MTAC
+
+Package: xyz.cypwn.otadisabler
+Architecture: iphoneos-arm64e
+Version: 0.6
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 9.0), mobilesubstrate
+Filename: debs/xyz.cypwn.otadisabler_0.6_iphoneos-arm64e.deb
+Size: 71106
+MD5sum: 4cd3f7e0b344296443bdbc7fc7ce05ce
+SHA1: 309355637bdcc7210e774eaaf241289c1e5aa308
+SHA256: 9e5e6dfe99a1eb35047d4c5b04885c182fbc910312a72464a6f7a53bb8872836
+SHA512: f19ab0cf8206bf5ec443e977e65a66733f0d4af548530d94b5b20b91717b9f811c0d776d641ad85c8dbdfc28ed3ddad5b39aa676de2175a25dbab170b5bd3bc7
+Description: Disable OTA and remove badges on home screen, etc.
+Depiction: https://repo.cypwn.xyz/depiction/3016
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3016
+Icon: https://repo.cypwn.xyz/packages/OTADisabler-Rootless/icon.png
+Name: OTADisabler
+Author: ichitaso
+
+Package: xyz.cypwn.snapper3qolfixes
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 1.0.5000)
+Filename: debs/xyz.cypwn.snapper3qolfixes_1.0_iphoneos-arm64e.deb
+Size: 40032
+MD5sum: 4220056103ef86781e6989ab28ce485c
+SHA1: 3e9e4a51c2dc63c3e04f27661db4da5cc7267b50
+SHA256: ef45aef9668b895d8d07f58f072937015d2205643a4535d7a6ca40015ea852bb
+SHA512: e00bae21185e0acc846e2abf6c26b2a26c4dcf7306021c658d7482aeb92a8952c98b7c204069dba8325fd1f49613d5e1cb9de4a8df3da599c0a14a5c753a2141
+Description: If using 7 buttons or more, fully show 7 buttons instead of the last button being cropped + add 2 additional plugins for iMark and Piiico.
+Depiction: https://repo.cypwn.xyz/depiction/2517
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/2517
+Icon: https://repo.cypwn.xyz/packages/Snapper3QoLFixes-Rootless/icon.png
+Name: Snapper 3 QoL Fixes
+Author: zqbb & SquidForce
 
 Package: com.sini921.cursorpro
 Architecture: iphoneos-arm64e
