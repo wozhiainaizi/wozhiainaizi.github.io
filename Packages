@@ -239,6 +239,23 @@ Description: Gestures
 Name: SquidGesture Pro
 Author: SquidForce
 
+Package: wiki.qaq.trapp.jb
+Architecture: iphoneos-arm64e
+Version: 4.8-3683
+Section: 初入仙途
+Maintainer: Lessica <82flex@gmail.com>
+Installed-Size: 61808
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
+Filename: debs/wiki.qaq.trapp.jb_4.8-3683_iphoneos-arm64e.deb
+Size: 15290118
+MD5sum: c403d8b084d29696294c0073866975ab
+SHA1: cec4d4ef6e619193c0f3a24b9b72a67913b8386e
+SHA256: 09e8f5b9f863577570180981c2ef315c19def68a367f1ded887625b41b990741
+SHA512: d4084b8bba15a29d7f40ff2e4b94dd4a7fece87b0d5ff42c66f956471660d2f0e5e3975bf0a939943077fb4399f350f629b6d359a615495dc501f0fc66991954
+Description: Record your phone calls like never before.
+Name: TrollRecorder JB
+Author: Lessica <82flex@gmail.com>
+
 Package: com.rain.120hzstable
 Architecture: iphoneos-arm64e
 Version: 1.3.0+crack1
@@ -3790,6 +3807,26 @@ Description: Keeps 4K output but cuts encoder/disk load: 28 Mbps instead of 50 M
 Name: ScreenRecord4K60 Optimized
 Author: Local
 
+Package: xyz.cypwn.senri
+Architecture: iphoneos-arm64e
+Version: 1.1-1
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common (>= 1.17)
+Filename: debs/Senri汉化_xyz.cypwn.senri_1.1-1_iphoneos-arm64e.deb
+Size: 236216
+MD5sum: a3e851bd19f88d359d52e980022d0586
+SHA1: 2080f3310eaa554783759c0efc61aa8dc49333cf
+SHA256: c8ec4393be0b5aa4b1db3c56c5f33c85a7f10505f330a4d3ea9064b49bb9063d
+SHA512: 4abd1dbd856d1dd94c4095230ae654d0207d7efa9155a92d43fd74ea8879469ec0a8a7c3b544c04a9638a784cb78853ef650253e312d87993aa0314b6fb7b191
+Description: 自动记录系统通知与附件，再也不怕错过任何通知。
+Depiction: https://repo.cypwn.xyz/depiction/1863
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/1863
+Author: Antoine
+Name: Senri 通知记录
+Icon: https://img.chariz.cloud/icon/senri/icon@3x.png
+
 Package: com.susudear.sharingdalertwatchdog
 Architecture: iphoneos-arm64e
 Version: 1.0.8
@@ -6822,6 +6859,67 @@ SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3619
 Icon: https://repo.cypwn.xyz/packages/AnxieTea-Rootless/icon.png
 Name: AnxieTea
 Author: AADiOS
+
+Package: xyz.cypwn.battman
+Architecture: iphoneos-arm64e
+Version: 1.1.0.2
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 12.0), cy+model.iphone (>= 10.1) | cy+model.ipad (>= 8.1), libintl8 | libintl
+Conflicts: com.torrekie.battman
+Filename: debs/xyz.cypwn.battman_1.1.0.2_iphoneos-arm64e.deb
+Size: 2949614
+MD5sum: f2578cf029f3c9ee85b6ac74c67736db
+SHA1: 48fd59a5a98034b71a2263bda8edceea6903a346
+SHA256: 01401bd61e5b288880c6e6c7972af13748ee23e9ba4e780db8c744d0de71abbe
+SHA512: bc7bf958f0820133a13c5a036d134022ade6d33817d888efb5544009047220ae78183d5949ff16410a5c2cf58374f777644f25ef8c6be376936f66112707c49d
+Description: Battman the Battery Manager
+Depiction: https://repo.cypwn.xyz/depiction/3708
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3708
+Icon: https://repo.cypwn.xyz/packages/Battman-Rootless/icon.png
+Name: Battman
+Author: Torrekie
+
+Package: xyz.cypwn.ding
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, ws.hbang.common (>= 1.17), firmware (>= 13.0)
+Filename: debs/xyz.cypwn.ding_1.1.0_iphoneos-arm64e_汉化.deb
+Size: 28412
+MD5sum: a3d3075802c363c2fa49ac937dcd57b8
+SHA1: a3e08e08bbe4f1776f6466cdfb3058356190ce02
+SHA256: 6727159de0946b4c9503954ffcbd918f266157f7993ef5f26a3ff7b9b9c058cb
+SHA512: 0b1dd598dce2d84af90e4be0b439c2b26f92f31422a15039a5492bb6a9c0a747075108ac8332464be81cfadff61eb81c4e499f4880fc6604b004e6b9011c3ab3
+Description: Take control of your ringer switch!
+Depiction: https://repo.cypwn.xyz/depiction/1457
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/1457
+Author: Nebula
+Name: Ding
+Icon: https://img.chariz.cloud/icon/ding/icon@3x.png
+
+Package: xyz.cypwn.dumpdecrypter
+Architecture: iphoneos-arm64e
+Version: 1.5-1
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), mobilesubstrate
+Filename: debs/xyz.cypwn.dumpdecrypter_1.5-1_iphoneos-arm64e.deb
+Size: 535396
+MD5sum: 38ea3f237daf954d450fbaa87cb32ee1
+SHA1: 40b2096c3b2467c4295806bfb46a8db2a2b3f41f
+SHA256: a2f807b72b5ca8ef54adbbd748a01fa51f70fc921c3d01ab64979d1a5ac4091e
+SHA512: 5cd61d1f69f998f21f85cc3724502a2e68a090152f6e500c61c4350db461a047162cff586168b30f8e02845557cc4cf27696a1dae0a143b27b257738689f3a4a
+Description: Decrypt iOS Apps and Plugins, Supports iOS15+
+Depiction: https://repo.cypwn.xyz/depiction/2893
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/2893
+Icon: https://repo.cypwn.xyz/packages/DumpDecrypter-Rootless/icon.png
+Name: DumpDecrypter
+Author: Netskao
 
 Package: xyz.cypwn.k2gecamen
 Architecture: iphoneos-arm64
