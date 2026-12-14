@@ -4388,6 +4388,30 @@ Sponsor: Ai-小苹果™
 Icon: file:///Applications/Cydia.app/Sections/System.png
 Icon2: 17.png
 
+Package: com.cydiabc.photoscore-rootless
+Architecture: iphoneos-arm64e
+Version: 1.4.1-1
+Section: 红尘琐事
+Maintainer: Ai-小苹果™
+Provides: com.zijian.photoscore
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: ellekit (>= 1.2), preferenceloader (>= 2.2), firmware (>= 15.0)
+Conflicts: com.zijian.photoscore
+Replaces: com.zijian.photoscore
+Filename: debs/com.cydiabc.photoscore-rootless_1.4.1-1_iphoneos-arm64e.deb
+Size: 406934
+MD5sum: dd7ae54bb39958c77edb2b208d44feb4
+SHA1: 857ce423f4255db0b62a2df8d53a2e11cbb1bf67
+SHA256: ee7631a284dce550de77ab8af72e694015a145df659c3f3e68d390d455a0a84e
+SHA512: 1e95927aef1d7b692c9718ec8484086ef766f7f48bf47c54c274ba03fc3894998052a5af3a4ef6f2f9171e3a11ba73a18b5ac8b33b071856b2dce0b3701c4357
+Description: 自定义的视图、导航、布局和相册，增强 Apple 照片体验，具体效果预览截图
+A12: 1
+Name: PhotosCore相册增强-Rootless
+Author: zjer
+Sponsor: Ai-小苹果™
+Icon: file:///Applications/Cydia.app/Sections/System.png
+Icon2: 16.png
+
 Package: com.dao.keybar
 Architecture: iphoneos-arm64e
 Version: 1.0
@@ -5643,6 +5667,26 @@ Name: Galaxy
 Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Section: 红尘琐事
+Maintainer: Tsangbaby
+Installed-Size: 3308
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/com.tsangbaby.galaxy_1.1.0_iphoneos-arm64e.deb
+Size: 756468
+MD5sum: 2381404898648a0589dc903847b2a008
+SHA1: 5b2ae87153cb4d398b19dbdf8995a7dd9d17ef11
+SHA256: f8c855ecb40e6ef83a0f7a2f638ea84ea7e2077584a7239bd0545ced24085775
+SHA512: c5399c0c4fd3ace163a2bcb25bf7fa2cda59b95399eb4685008a487557808db90da3d0ece96f2eca5f5c21b65a0893c38ab64ba24a8e02346166f814c1af3f1e
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
+X-Local-Modification: TrollOpen switch moved into Open With section row with row icon; header banner removed; device untested
 
 Package: com.tsangbaby.pulloverx
 Architecture: iphoneos-arm64e
