@@ -7045,6 +7045,29 @@ Icon: https://repo.cypwn.xyz/packages/Lynx2Localizations-Rootless/icon.png
 Name: Lynx 2 Localizations
 Author: MTAC
 
+Package: xyz.cypwn.mikkyypro
+Architecture: iphoneos-arm64e
+Version: 1.0.9k
+Section: 红尘琐事
+Maintainer: CyPwn
+Provides: com.m4fn3.mikkyy
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.mikkyy, com.m4fn3.mikkyy.pro
+Replaces: com.m4fn3.mikkyy
+Filename: debs/xyz.cypwn.mikkyypro_1.0.9k_iphoneos-arm64e.deb
+Size: 18280058
+MD5sum: 804f1ad57a093f0f96dc0a78bf81829e
+SHA1: a3511904d74f8c21f5166382344e390007c85352
+SHA256: 3de5fca8629f528839373fe0bd21cbab622d92aa9a5bd1768e87d9f4b0602ef4
+SHA512: 94de29b3b821e847bde61c18107ad44f320d61f1876570881ac9959ef17982398b2c1104fae1df6a6eb8474244dff570baf95b4111f54ce8ea4d5124f5f6192b
+Description: Everything in Mikkyy, plus UI theming beyond app icons and the full set of icon adjustments — corner radius, icon scale, label and overlay options.
+Depiction: https://repo.cypwn.xyz/depiction/3723
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3723
+Icon: https://repo.cypwn.xyz/packages/MikkyyPro-Rootless/icon.png
+Name: Mikkyy Pro
+Author: m4fn3
+
 Package: xyz.cypwn.otadisabler
 Architecture: iphoneos-arm64e
 Version: 0.6
