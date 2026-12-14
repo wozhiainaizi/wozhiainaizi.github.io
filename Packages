@@ -7065,6 +7065,26 @@ Icon: https://repo.cypwn.xyz/packages/OTADisabler-Rootless/icon.png
 Name: OTADisabler
 Author: ichitaso
 
+Package: xyz.cypwn.senri
+Architecture: iphoneos-arm64e
+Version: 1.1-1
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, firmware (>= 14.0), preferenceloader, ws.hbang.common (>= 1.17)
+Filename: debs/xyz.cypwn.senri_1.1-1_iphoneos-arm64e.deb
+Size: 208044
+MD5sum: 99a9de9ec352ef8d44d81c696a5624cb
+SHA1: cb7c516de4b059aa93db7ce397966b1b760ae6e4
+SHA256: 654d01cd81e65563eed5a81c08152b3bf5746890afa9ec4e44c0a1473482687a
+SHA512: 6d3a317ce35490a45039053e1aec9bf9309b4ed1544db5f6d726230b8bf257d92d10949fb8fdaa59360f06164be28de2b5162b7dc7ca0b41a859a19e3a8b4871
+Description: 自动记录系统通知与附件，再也不怕错过任何通知。
+Depiction: https://repo.cypwn.xyz/depiction/1863
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/1863
+Author: Antoine
+Name: Senri 通知记录
+Icon: https://img.chariz.cloud/icon/senri/icon@3x.png
+
 Package: xyz.cypwn.snapper3qolfixes
 Architecture: iphoneos-arm64e
 Version: 1.0
