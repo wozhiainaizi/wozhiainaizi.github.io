@@ -6339,28 +6339,6 @@ Name: Liquid (Gl)ass · 泽哥维护兼容版
 Author: dylv&泽哥
 Icon: https://MrSuuu.github.io/Sileo/depictions/icon.png
 
-Package: com.cydia.love.dynamicnotland-Rootless
-Architecture: iphoneos-arm64e
-Version: 1.2.4
-Section: 红尘琐事
-Maintainer: Ant 蚂蚁源™ <admin@cydia.pro>
-Installed-Size: 348
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000)
-Conflicts: com.nathan.dynamicnotland
-Filename: debs/dynamicnotland_1.2.4_e.deb
-Size: 16622
-MD5sum: e5edc17164d3fb6d83eaa65527026fbf
-SHA1: 8c6f1df7eae1a2ff4459eae5aa2e99135d0c8449
-SHA256: 2275584ca6af3d95e4952d5a0ee718e5a8a712cc1345fca017ad23e8322b7eca
-SHA512: 19be88f4eda06b8cf3e49f7818816b2692bb7157c926731df1f0c3b160d86d439f2ef1789b48f72813c04cd2e7d0821d9896e4e8c437f9b7f82da7f91b8ba3d2
-Description: 在 14 Pro 系列上，隐藏未使用时的灵动岛，有些有强迫症的人有此需求，能理解但不支持！
-Tag: 1
-Name: DynamicNotLand 隐藏灵动岛
-Author: Nathan
-Sponsor: Ant 蚂蚁源™ <https://apt.cydia.pro/>
-Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
-
 Package: cn.zqbb.hello.bundleid
 Architecture: iphoneos-arm64e
 Version: 1.6.1-5
@@ -7365,4 +7343,26 @@ Name: 骚强动态开关
 Author: Saoqiang
 Icon: https://axs66.github.io/pro/icon/switchart.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/switchart/js.json
+
+Package: com.cydia.love.dynamicnotland-Rootless
+Architecture: iphoneos-arm64e
+Version: 1.2.4
+Section: 红尘琐事
+Maintainer: Ant 蚂蚁源™ <admin@cydia.pro>
+Installed-Size: 348
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Conflicts: com.nathan.dynamicnotland
+Filename: debs/隐藏灵动岛dynamicnotland_1.2.4_e.deb
+Size: 16622
+MD5sum: e5edc17164d3fb6d83eaa65527026fbf
+SHA1: 8c6f1df7eae1a2ff4459eae5aa2e99135d0c8449
+SHA256: 2275584ca6af3d95e4952d5a0ee718e5a8a712cc1345fca017ad23e8322b7eca
+SHA512: 19be88f4eda06b8cf3e49f7818816b2692bb7157c926731df1f0c3b160d86d439f2ef1789b48f72813c04cd2e7d0821d9896e4e8c437f9b7f82da7f91b8ba3d2
+Description: 在 14 Pro 系列上，隐藏未使用时的灵动岛，有些有强迫症的人有此需求，能理解但不支持！
+Tag: 1
+Name: DynamicNotLand隐藏灵动岛
+Author: Nathan
+Sponsor: Ant 蚂蚁源™ <https://apt.cydia.pro/>
+Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
 
