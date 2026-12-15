@@ -1994,6 +1994,25 @@ Name: 相册增强
 
 Package: com.sini.photos
 Architecture: iphoneos-arm64e
+Version: 1.3.1
+Section: 本命法器
+Maintainer: iOSign
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.sini.photos_1.3.1_iphoneos-arm64e.deb
+Size: 18480
+MD5sum: be0b61539994cd23fe357acabe73dd85
+SHA1: fe9d3abccdffa20c2d7a175290e2ef35af2b9d1f
+SHA256: 7a2e25b326b315d485d7515843e72b7bb31460583ed5ad47df1ca79a8816af86
+SHA512: 59e6b67a99514fd1c391f33932d0110aae6dc3b1be1aa9fe24aae3d59533a9763c464bf88d74201f3eeed846d716948b5aa753ff34c62f8bd695f68437f546d0
+Description: 自用备份。
+Author: iOSign
+icon: https://huayuarc.github.io/icon/xc.jpg
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/photos/js.json
+Name: 相册增强
+
+Package: com.sini.photos
+Architecture: iphoneos-arm64e
 Version: 1.6.1
 Section: 本命法器
 Maintainer: iOSign
