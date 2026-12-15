@@ -1975,6 +1975,25 @@ icon: https://huayuarc.github.io/icon/xc.jpg
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/photos/js.json
 Name: 相册增强
 
+Package: com.sini.photos
+Architecture: iphoneos-arm64e
+Version: 1.6.1
+Section: 本命法器
+Maintainer: iOSign
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000)
+Filename: debs/com.sini.photos_1.6.1_iphoneos-arm64e.deb
+Size: 20072
+MD5sum: 693a6a4d91e0d73e98447fb46abe8a06
+SHA1: cc39e5791bd40f56d6b152629934f5374e1b321d
+SHA256: a0bade307e2f6f94146aaca3628a72781d09105a957f8203787a7a1384d19f2a
+SHA512: 5f62cf9a71d72762edb43ed4824d089da24d530629b0e63272db7c8d1ea8eb8ded31765268cb40af3a321348f7aa2560d9a1d1ddc9fc1f77abb3d05a8dfe4b03
+Description: 自用备份。
+Author: iOSign
+icon: https://huayuarc.github.io/icon/xc.jpg
+Sileodepiction: https://sini921.github.io/repo/sileodepiction/photos/js.json
+Name: 相册增强
+
 Package: com.snail.always120.roothide
 Architecture: iphoneos-arm64e
 Version: 1.2.0
