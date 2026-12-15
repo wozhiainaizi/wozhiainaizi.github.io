@@ -1530,6 +1530,23 @@ Description: 轻量后台守护插件，支持多种运行方式与任务角色�
 Name: StayAlive Lite
 Author: crctdd
 
+Package: com.crctdd.taplink
+Architecture: iphoneos-arm64e
+Version: 0.0.9
+Section: 本命法器
+Maintainer: crctdd
+Installed-Size: 1112
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.taplink_0.0.9_iphoneos-arm64e.deb
+Size: 195486
+MD5sum: 87a211d210c5703e47d3902640ec44ab
+SHA1: dd17106c709cf93a5e9539de230b649a288d9091
+SHA256: ec84066b477d7097e3244f79c38fa2a46b1b71044b6692a8af56d9ad6b4022b1
+SHA512: b29e25e943bb9312fc5de14d830395c3aef81fda50cd34f421f94eb7399664ed18fab5658c2cd3132e9ef7bf69eb1f6d6be960e6f55cf784a1640453a2ac4bd8
+Description: 通过悬浮触发点，将点击映射到指定位置，内置多种触发结果。(支持iOS 15-17)
+Name: TapLink
+Author: crctdd
+
 Package: com.doimty.promotion
 Architecture: iphoneos-arm64e
 Version: 1.0.15-1
@@ -4213,6 +4230,26 @@ Description: 专注 iOS 操作自定义的增强插件，融合物理按键、�
  多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
 Name: AxisKeyGesture (多维轴向按键手势)
 Author: aa22qq
+
+Package: com.Axs.glasssuitex
+Architecture: iphoneos-arm64e
+Version: 2.0-9
+Section: 红尘琐事
+Maintainer: 陈庆
+Installed-Size: 7700
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), firmware (<< 18.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Filename: debs/com.axs.glasssuitex_2.0-9_iphoneos-arm64e.deb
+Size: 6468718
+MD5sum: 422f04a8e1caf8c38549ca700607aabc
+SHA1: 973a6513ce80de03685a6a750739798ad7a9c8f0
+SHA256: 1b1c40625f60b39e0d8a4750f9680bc16831ef46d8dc66f4cfce4fe0209d6852
+SHA512: 8e760565094f504740148bbacd4f307030c0a211417a06626324e393a1058e79fea2aaa102335dcaaaa68616ca7ec8dc5d515a50e5fef69bcd554f1cab814769
+Description: Chen Qingge's Jigou plugin, no matter what junk it is, dares to sell it for 588 yuan? ?
+Name: GlasscapeX
+Author: 陈庆
+Icon: https://axs66.github.io/pro/icon/glasssuitex.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/glasssuitex/js.json
 
 Package: com.axs.screenshellpro
 Architecture: iphoneos-arm64e
