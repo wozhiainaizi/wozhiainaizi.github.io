@@ -4329,6 +4329,24 @@ Description: 让系统指南针重新显示经纬度和海拔，并增加精度�
 Name: compass-hook
 Author: crctdd
 
+Package: com.crctdd.dasx
+Architecture: iphoneos-arm64e
+Version: 0.0.5
+Section: 红尘琐事
+Maintainer: crctdd
+Installed-Size: 200
+Depends: mobilesubstrate, firmware (>= 15.0), firmware (<< 18.0)
+Conflicts: cn.zqbb.stopautolaunchapps
+Filename: debs/com.crctdd.dasx_0.0.5_iphoneos-arm64e.deb
+Size: 6700
+MD5sum: a6e15d515c98aec87c498287626f654c
+SHA1: 703566172416323654df3c31344e350d23e5b009
+SHA256: 92a021d35e4addd4b9d623bda68ce725db20ba8dda2b2edc433c8634b8cc89a4
+SHA512: f8002821e967c3f1902452608fe83a0ccfffbeed151f338478ce3cf55ba41da3976afa5e28d785e824505a31f867d8b093486cbc4fc938b67f7af609dad02eda
+Description: 禁用未使用的APP在后台预热；无设置项。(支持iOS 15-17)
+Name: DasX
+Author: crctdd
+
 Package: com.crctdd.disablecarrierpop
 Architecture: iphoneos-arm64e
 Version: 0.0.1
