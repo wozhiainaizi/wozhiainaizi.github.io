@@ -2000,31 +2000,12 @@ Maintainer: iOSign
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000)
 Filename: debs/com.sini.photos_1.3.1_iphoneos-arm64e.deb
-Size: 18480
-MD5sum: be0b61539994cd23fe357acabe73dd85
-SHA1: fe9d3abccdffa20c2d7a175290e2ef35af2b9d1f
-SHA256: 7a2e25b326b315d485d7515843e72b7bb31460583ed5ad47df1ca79a8816af86
-SHA512: 59e6b67a99514fd1c391f33932d0110aae6dc3b1be1aa9fe24aae3d59533a9763c464bf88d74201f3eeed846d716948b5aa753ff34c62f8bd695f68437f546d0
-Description: 自用备份。
-Author: iOSign
-icon: https://huayuarc.github.io/icon/xc.jpg
-Sileodepiction: https://sini921.github.io/repo/sileodepiction/photos/js.json
-Name: 相册增强
-
-Package: com.sini.photos
-Architecture: iphoneos-arm64e
-Version: 1.6.1
-Section: 本命法器
-Maintainer: iOSign
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000)
-Filename: debs/com.sini.photos_1.6.1_iphoneos-arm64e.deb
-Size: 20072
-MD5sum: 693a6a4d91e0d73e98447fb46abe8a06
-SHA1: cc39e5791bd40f56d6b152629934f5374e1b321d
-SHA256: a0bade307e2f6f94146aaca3628a72781d09105a957f8203787a7a1384d19f2a
-SHA512: 5f62cf9a71d72762edb43ed4824d089da24d530629b0e63272db7c8d1ea8eb8ded31765268cb40af3a321348f7aa2560d9a1d1ddc9fc1f77abb3d05a8dfe4b03
-Description: 自用备份。
+Size: 18648
+MD5sum: 3022b6c4883f0553dfd23673613032e2
+SHA1: 2de3c832c513c80f57016fd88abd697dcf2652e4
+SHA256: 209991e967d702b1dccbe140673a09a4197b31e3f6bd74ac6b5382c78e1ab79a
+SHA512: e07b1ae2e005a8cfcbfe2a1cf2ce15a6df2835d3a981a251e4a63dee85eb8f75ee6d45ceb430025b249dc03187ba55de1b621cabac7ecfb16a3453fd283ba6d9
+Description: 自用备份。长按相簿切换深色模式。
 Author: iOSign
 icon: https://huayuarc.github.io/icon/xc.jpg
 Sileodepiction: https://sini921.github.io/repo/sileodepiction/photos/js.json
