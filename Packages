@@ -4701,6 +4701,23 @@ Description: 后台一键清理，无设置，可下拉锁定。已锁应用滑�
 Name: 后台一键清理
 Author: iosdump
 
+Package: com.iosdump.hotaiqingli
+Architecture: iphoneos-arm64e
+Version: 0.0.3
+Section: 红尘琐事
+Maintainer: iosdump
+Installed-Size: 358
+Depends: mobilesubstrate
+Filename: debs/com.iosdump.hotaiqingli_0.0.3_iphoneos-arm64e.deb
+Size: 31696
+MD5sum: cc754395e2c3d32f786980bc6adbff8f
+SHA1: d3a4e1d624fed11022e8caee6722301a460308ae
+SHA256: 0097cf03e420e95c4294c6f019c74554ab347d7e73c81db7fea48c3ee6687474
+SHA512: 12883f8c9a6d274af9737feaee225ffcb0cd2cae5f4c3fa8d4215722b0a2950c530fb3d78fa6a2a9400446b1bf382efca8b38e742c9c6124e1f42e1ab36a7715
+Description: 后台一键清理，无设置，可下拉锁定。已锁应用滑掉不杀后台。支持iOS14-17
+Name: 后台一键清理
+Author: iosdump
+
 Package: com.iosdump.jumpselect
 Architecture: iphoneos-arm64e
 Version: 1.3
@@ -6954,6 +6971,27 @@ Icon: https://repo.cypwn.xyz/packages/DumpDecrypter-Rootless/icon.png
 Name: DumpDecrypter
 Author: Netskao
 
+Package: xyz.cypwn.findalert
+Architecture: iphoneos-arm64e
+Version: 2.2k
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 5.0), mobilesubstrate
+Conflicts: ha.tinyapps.FindAlert
+Filename: debs/xyz.cypwn.findalert_2.2k_iphoneos-arm64e.deb
+Size: 2799080
+MD5sum: aa16e32a756dfefc688cc866073c4db1
+SHA1: 337af18dd65a3c5235b9eddd578fe28dcad6edd4
+SHA256: b4b1deca2fed7abce0dae7e9a0a71ec9c56dced501d3052bcedc8db6a4769b61
+SHA512: 6241e426fecaa4c19a3ace6048252fa4590c134f43ffb65084319cacf4cfbd50f20f8caec90ae9691d8b1a39cf8205069e8ea0ee1f3483a308c3dae451053d1b
+Description: Notifies you immediately when tracked by others via [FindMyiPhone] or [FindMyFriends], and stores all tracking records as well, running in BACKGROUND for all iOS devices running iOS 5.1.1~16.5.1, including iPhone 6/6+/6S/6S+/7/7+/SE/8/8+/X/XR/Xs/Max/11/11Pro/12. NOTE if it does not work, please reboot your device.
+Depiction: https://repo.cypwn.xyz/depiction/3758
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3758
+Icon: https://repo.cypwn.xyz/packages/FindAlert-Rootless/icon.png
+Name: Find Alert
+Author: Tinyapps
+
 Package: xyz.cypwn.instantcamera
 Architecture: iphoneos-arm64e
 Version: 1.1.1
@@ -7160,6 +7198,27 @@ SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/1863
 Author: Antoine
 Name: Senri 通知记录
 Icon: https://img.chariz.cloud/icon/senri/icon@3x.png
+
+Package: xyz.cypwn.siriplus
+Architecture: iphoneos-arm64e
+Version: 2.0k
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: dev.theos.orion (>= 1.0.0), com.opa334.ccsupport, mobilesubstrate, firmware (>= 14.0)
+Conflicts: com.uckermark.siriplus
+Filename: debs/xyz.cypwn.siriplus_2.0k_iphoneos-arm64e.deb
+Size: 1321958
+MD5sum: eaccc36426251744da5f2739f387f902
+SHA1: 18218caa46357df969794b16563fcf3b7ad1d043
+SHA256: 48d9bcaffa15f6cdfd3a2e7ed6f676e8e0d77c1a98979e57b9e09d497456ecfa
+SHA512: 152450a312be749fc9f591ee091b125c2389d872a6dc71c8ff48d4a397b12a3a29bc5359feb614cd4479c093fb3f4cc14e50cc62bf7310cf6ede32bf4da1851f
+Description: Replace Siri with Large Language Models
+Depiction: https://repo.cypwn.xyz/depiction/3768
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3768
+Icon: https://repo.cypwn.xyz/packages/SiriPlus-Rootless/icon.png
+Name: SiriPlus
+Author: Uckermark
 
 Package: xyz.cypwn.snapper3qolfixes
 Architecture: iphoneos-arm64e
