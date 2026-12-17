@@ -7198,6 +7198,27 @@ Icon: https://repo.cypwn.xyz/packages/MikkyyPro-Rootless/icon.png
 Name: Mikkyy Pro
 Author: m4fn3
 
+Package: xyz.cypwn.myrtle
+Architecture: iphoneos-arm64e
+Version: 1.5.2k
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.m4fn3.myrtle
+Filename: debs/xyz.cypwn.myrtle_1.5.2k_iphoneos-arm64e.deb
+Size: 15975458
+MD5sum: 0c6126d1b4274e13f46fcb8de42e72d5
+SHA1: c274afbab23850c7caf4d59b1fee181ae143f6a6
+SHA256: 7c3345abefaef2c1dcf4f429ed2985300f31e02e02520a5e41dadac9e7a4682b
+SHA512: 7606bd69d71004f8161ce9f8cffec8638df8a5ea6d65cd8c70d60a3da4ad743b6de04c6f0c5a277338bba751ad1532587586c942e49e9702ca5c374ee091fb16
+Description: Ultimate control over your device through multitasking.
+Depiction: https://repo.cypwn.xyz/depiction/3694
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3694
+Icon: https://repo.cypwn.xyz/packages/Myrtle-Rootless/icon.png
+Name: Myrtle
+Author: mafu
+
 Package: xyz.cypwn.otadisabler
 Architecture: iphoneos-arm64e
 Version: 0.6
