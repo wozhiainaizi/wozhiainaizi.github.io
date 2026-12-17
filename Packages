@@ -4845,6 +4845,25 @@ Name: Hammer It
 Author: lclrc(SquidForce)
 Icon: file:///var/jb/Library/PreferenceBundles/HammerItPrefs.bundle/HammerIt@3x.png
 
+Package: com.lclrc.squidgesture
+Architecture: iphoneos-arm64e
+Version: 2.1.6
+Section: 红尘琐事
+Maintainer: lclrc(SquidForce)
+Installed-Size: 7044
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 14.0), com.opa334.altlist
+Filename: debs/com.lclrc.squidgesture_2.1.6_iphoneos-arm64e.deb
+Size: 5858338
+MD5sum: 98eced8228d4916a5df6587c20830438
+SHA1: 6ce602322bb286e1ae7055e5fb13dcb922f231ed
+SHA256: 1c6b55e8564c035f2cb84c23213a589b6687775ea5ba3237bd3e797474973e23
+SHA512: 31ec0443e78374ee29d068f84ac1cf3d99c422e45410eebd856090c7a021fb93b44067182edf3221695a367c822c162f73d48a01f5bc15667f911856d4795498
+Description: Gestures
+Name: SquidGesture
+Author: lclrc(SquidForce)
+Icon: file:///var/jb/Library/PreferenceBundles/SquidGesturePrefs.bundle/SquidGesture_icon@3x.png
+
 Package: com.local.screenrecord4k60
 Architecture: iphoneos-arm64e
 Version: 0.2.0
@@ -7259,6 +7278,28 @@ SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/2517
 Icon: https://repo.cypwn.xyz/packages/Snapper3QoLFixes-Rootless/icon.png
 Name: Snapper 3 QoL Fixes
 Author: zqbb & SquidForce
+
+Package: xyz.cypwn.velvet2
+Architecture: iphoneos-arm64e
+Version: 2.1.2
+Section: 红尘琐事
+Maintainer: CyPwn
+Installed-Size: 1184
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Conflicts: com.initwithframe.velvet
+Filename: debs/xyz.cypwn.velvet2_2.1.2_zh-Hans_iphoneos-arm64e.deb
+Size: 112980
+MD5sum: 7ac7c646f15d48d501affb1725f89d0a
+SHA1: f226041ca8f3e213ef23823fea325361f1c0ca3e
+SHA256: f16fbc14835841ff0c9ccca397d38130430e56061cb96c27bc000bd7d99a156f
+SHA512: 602029518279db14a7f70cde1b4db9f21698e5fefd96767a68a3ef14d733bbcaa311e4260d2f982a18efec8800842400944b9cef90269b30480341088ce69892
+Description: 一款可完全自定义通知外观的越狱插件（简体中文汉化版）
+Depiction: https://repo.cypwn.xyz/depiction/1201
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/1201
+Author: NoisyFlake <support@noisyflake.com>
+Name: Velvet 2
+Icon: https://img.chariz.cloud/icon/velvet-2/icon@3x.png
 
 Package: com.sini921.cursorpro
 Architecture: iphoneos-arm64e
