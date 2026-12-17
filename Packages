@@ -4231,6 +4231,27 @@ Description: 专注 iOS 操作自定义的增强插件，融合物理按键、�
 Name: AxisKeyGesture (多维轴向按键手势)
 Author: aa22qq
 
+Package: com.aa22qq.axiskey
+Architecture: iphoneos-arm64e
+Version: 30.0.0
+Section: 红尘琐事
+Maintainer: aa22qq
+Installed-Size: 1896
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.aa22qq.axiskey_30.0.0_iphoneos-arm64e.deb
+Size: 321682
+MD5sum: c90616fe19a548e7e0b521d69473884d
+SHA1: 09ebd455d35538d4465ba285ea7ab5e078381eee
+SHA256: 8e7945af296388c8f668671557654963d47b2b3617dc241de28bec732840efc7
+SHA512: 1867dbefb2f0d48972053ed7c163bc6c7c7a3260c3539612404a04c9ea33eeabf1533a0e873f83c6414473a8e26e1ba59e7ad21736084422e555b40245b5ea1f
+Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
+ 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
+ 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
+ 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
+ 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
+Name: AxisKeyGesture (多维轴向按键手势)
+Author: aa22qq
+
 Package: com.Axs.glasssuitex
 Architecture: iphoneos-arm64e
 Version: 2.0-9
