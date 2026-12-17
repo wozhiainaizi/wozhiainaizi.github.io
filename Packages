@@ -6925,6 +6925,26 @@ Depiction: https://owngoal-dev.github.io/Inspector/
 SileoDepiction: https://owngoal-dev.github.io/Inspector/depiction.json
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
 
+Package: xyz.cypwn.aerial
+Architecture: iphoneos-arm64e
+Version: 5.1k
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, com.opa334.ccsupport
+Filename: debs/xyz.cypwn.aerial_5.1k_iphoneos-arm64e-1_zh-CN.deb
+Size: 29524972
+MD5sum: 81ef602d527fb416be816d0334b0448a
+SHA1: 42b5a7ba39dfd85fdd8d13fc8bcb7e780e2720a4
+SHA256: 8ad344e3029e72e0f12cf9fc22caed3812e3c65251906d9dd03378d2b644fbd9
+SHA512: b1e890d3bf406727cd4a516ba10e9630e32e75dc292ea53a6779f5ff8fbac0d8aedb76b27590ce45cfe26e73a53e3a42b217b277014e7123b219e1a9d84cc6f3
+Description: Stage Manager, redesigned for iOS. Cracked by trwmd34.
+Depiction: https://repo.cypwn.xyz/depiction/3630
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3630
+Icon: https://repo.cypwn.xyz/packages/Aerial-Rootless/icon.png
+Name: Aerial
+Author: uz.ra
+
 Package: xyz.cypwn.anxietea
 Architecture: iphoneos-arm64e
 Version: 1.0.6
