@@ -1395,6 +1395,23 @@ Description: 优化并释放部分运行内存。(支持iOS 15-17)
 Name: MemTrim
 Author: crctdd
 
+Package: com.crctdd.shorbar
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Section: 本命法器
+Maintainer: crctdd
+Installed-Size: 904
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.shorbar_1.0.8_iphoneos-arm64e.deb
+Size: 157896
+MD5sum: b50c9fbb2dddb9eb9f001f17f52353d7
+SHA1: ba38c7fb48b2db29e56f9e0f4d82ccd0958ae0e9
+SHA256: 708d18ed5a39640f8e7690a18b1c25d679b94dfdb60a6580adc05553be026071
+SHA512: 1c5231fcd14d7e5179395e653041c3de76f64e10e2f2dc078ae795366f81816b39d30a6cae30b573adde8ca69c328528d817814911efb89f6c30c967fb7e0211
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Name: ShortBar
+Author: crctdd
+
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64e
 Version: 0.3.0
@@ -3763,6 +3780,24 @@ Description: Stop specified apps from redirecting to App Store, Safari or other 
 Name: No Redirect 禁止跳转
 Author: Lessica <82flex@gmail.com>
 
+Package: com.ntonia.picsewcc
+Architecture: iphoneos-arm64e
+Version: 1.1.0+roothide
+Section: 红尘琐事
+Maintainer: Ntonia
+Installed-Size: 392
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/Picsew-cc模块-1.1.0-roothide.deb
+Size: 69542
+MD5sum: 009b1c6a892cc5b24cdd857286243d96
+SHA1: a9465bbc86d79ff025d3bbede0bff49b96e52033
+SHA256: 7ab57de7350fc33e26a343d6a9ba5364c394250fb4873f1b8b3a65426b4354dc
+SHA512: 28e1612dff71c986f8dc919b8e50e1b29c16978cf59a33481e3756b170efad0e5877b7ee24616f36d05f35dbbc722f8e315868fc9398d5effe544c1b2f3403c0
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）；可自行切换模块大小与素材。
+Name: Picsew-cc模块
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Author: Ntonia
+
 Package: byg.iosios.net.popoutbuttons
 Architecture: iphoneos-arm64e
 Version: 1.0.1
@@ -3782,6 +3817,32 @@ Name: PopOutButtons 按钮动画
 Author: tesla_man
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
+
+Package: local.qqallinone.control
+Architecture: iphoneos-arm64e
+Version: 9.3.78-1.86
+Section: 红尘琐事
+Maintainer: Hao
+Filename: debs/QQ彩虹糖_1.86_去授权.deb
+Size: 1334576
+MD5sum: 8494892d06b052306e106e86b80fbb4f
+SHA1: 456f05af3924c92d9bf663a9d4acad7cbba04f32
+SHA256: b6186382aaa00d1e6bfe5b6d199410bcacb8b7d7e50d0616a73fb87084ca8ee9
+SHA512: 2794231e0d6b71eb92cc80fca272a514007f9f5da582766cf74f980878973e937cd1feec1025b2900b7a9c28a9b78b4ff05da9705656e3f6d86130323e321566
+Description: QQ 增强：防撤回、语音保存、点歌、文字转语音、机型模拟、空间去广告
+ 面向 QQ 9.3.78 的增强插件。防撤回覆盖群主与管理员撤回他人消息；群聊语音可保存；
+ 表情包模板从软件源一键导入，选中即用本人头像合成动图；支持点歌、文字转语音、
+ 59 款 iPhone / iPad / iPod 机型模拟；在线音源可按官方分类筛选；QQ 空间去广告；
+ 素材与语音包独立存放，QQ 升级不丢。
+ .
+ 防撤回改用二进制函数指针拦截：在撤回回调入口替换函数指针，消息不进撤回流程，
+ QQ 也不会清理图片缓存；未命中或异常时自动回退原来的属性层方案，不影响原有保留能力。
+ 拦截后按 seq 补回「已撤回 · 本地保留」标记，重启 QQ 后仍然保留。
+ .
+ 1.86：修复一些已知问题。
+Name: QQ彩虹糖
+Author: Hao
+Icon: file:///var/jb/Library/Application%20Support/QQRainbowCandy/icon.png
 
 Package: com.lclrc.recordanywhere
 Architecture: iphoneos-arm64e
@@ -3955,6 +4016,28 @@ Description: 内置百度 OCR、GLM 和 Qwen 流式普通翻译；保留自定�
 Name: SuSuOCR
 Author: SuSuDear
 Icon: https://repo.susubaby.cn/icons/susuocr.png
+
+Package: xyz.cypwn.subtext
+Architecture: iphoneos-arm64e
+Version: 1.0.2-zh1
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 16.0), ellekit | mobilesubstrate, preferenceloader
+Conflicts: com.carterware.subtext
+Filename: debs/Subtext_1.0.2-zh1_iphoneos-arm64e.deb
+Size: 101280
+MD5sum: 303ba0f40d7eb6572782b757c61014c7
+SHA1: 58a25f90965193cbc5516fe3c035d9949eae57af
+SHA256: dbf47265dc4e8277225a6f9a191df9f7245e4fa6b64d198d59982386d1298b3e
+SHA512: 0ef258b1119ec98587362ec52d62595488ac90310097b4c40b721b10f5cb38f2978af8ba5b3c12b66da96b8f3f6d25e2347e0c862f3002e3b9ff806a5621dc9d
+Description: 为 iPhone 播放的任何内容提供实时字幕，边看边翻译成你的语言。视频、TikTok、YouTube、直播、语音消息和游戏都能在任意 App 中以可上下拖动的清爽字幕条显示字幕。选择正在说的语言和目标语言，原文会显示在译文上方。语音在你的 iPhone 上直接由设备播放的声音转成文字，从不使用麦克风，因此即使音量调到最低也能工作。翻译使用 Apple 的翻译服务，需要联网。支持 iOS 16 和 17。
+ 本包为中文汉化重打包版（版本号后缀 -zh1），只汉化界面与提示文案，功能与原版 1.0.2 一致。
+Depiction: https://repo.cypwn.xyz/depiction/3774
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3774
+Icon: https://repo.cypwn.xyz/packages/Subtext-Rootless/icon.png
+Name: Subtext
+Author: CarterWare
 
 Package: com.opa334.trollstorelite
 Architecture: iphoneos-arm64e
@@ -4262,6 +4345,27 @@ MD5sum: c90616fe19a548e7e0b521d69473884d
 SHA1: 09ebd455d35538d4465ba285ea7ab5e078381eee
 SHA256: 8e7945af296388c8f668671557654963d47b2b3617dc241de28bec732840efc7
 SHA512: 1867dbefb2f0d48972053ed7c163bc6c7c7a3260c3539612404a04c9ea33eeabf1533a0e873f83c6414473a8e26e1ba59e7ad21736084422e555b40245b5ea1f
+Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
+ 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
+ 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
+ 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
+ 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
+Name: AxisKeyGesture (多维轴向按键手势)
+Author: aa22qq
+
+Package: com.aa22qq.axiskey
+Architecture: iphoneos-arm64e
+Version: 31.0.0
+Section: 红尘琐事
+Maintainer: aa22qq
+Installed-Size: 1912
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.aa22qq.axiskey_31.0.0_iphoneos-arm64e.deb
+Size: 327624
+MD5sum: ea76c2b2c739b21aac6f080f657ef216
+SHA1: 0ce361cbf4d1b5aa6b61cac259da2b07bd1ef99d
+SHA256: f4a458b8dd347cb0dcaf861bef01de765d4d001f356cab6fc51d3efd862d7fd8
+SHA512: 617f828bb84c488d4fe8fb04eafdf71bd9585cbe53fcce78e0b4876d302ead381782dab2456fbfaf5529abc767b592c11fa3bb16713e17a95fbe6501ddb9feae
 Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
  支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
  除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
@@ -5834,6 +5938,25 @@ Author: Tsangbaby
 Icon: https://tsangbaby.github.io/Icon/Galaxy.png
 SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 X-Local-Modification: TrollOpen switch moved into Open With section row with row icon; header banner removed; device untested
+
+Package: com.tsangbaby.galaxy
+Architecture: iphoneos-arm64
+Version: 1.2.5
+Section: 红尘琐事
+Maintainer: Tsangbaby
+Installed-Size: 3276
+Depends: firmware (>= 15.0), preferenceloader
+Filename: debs/com.tsangbaby.galaxy_1.2.5_iphoneos-arm64.deb
+Size: 808046
+MD5sum: 4140164284bf5e7ebe910f00038485a7
+SHA1: 88f7bdfae226f3a699e3b095d0db9acd618bef4e
+SHA256: 53d02a43305d4e5fcef69204a692f37246bfe8fc93b1545c65cd458de7c46671
+SHA512: eaf023a25a8e8bcfea5b3b7eca40e793829c6cda48ee12a6eb53a0f8f797ac7abe5f95d70bdb0e092afe73d993cde7aee5f047d8840f35de982a87750ce48b1e
+Description: Independent circular app launcher for iOS 15 and later.
+Name: Galaxy
+Author: Tsangbaby
+Icon: https://tsangbaby.github.io/Icon/Galaxy.png
+SileoDepiction: https://tsangbaby.github.io/depictions/com.tsangbaby.galaxy/depiction.json
 
 Package: com.tsangbaby.pulloverx
 Architecture: iphoneos-arm64e
