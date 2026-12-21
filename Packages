@@ -1361,6 +1361,24 @@ Author: crctdd
 
 Package: com.crctdd.memtrim
 Architecture: iphoneos-arm64e
+Version: 0.1.10-1
+Section: 本命法器
+Maintainer: crctdd&mowang
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 18.0)
+Filename: debs/com.crctdd.memtrim_0.1.10-1_iphoneos-arm64e.deb
+Size: 116368
+MD5sum: f8e50b83c414db4d7ad256434b0d3fd8
+SHA1: 7314470e9ddf7cb83ee27535cb411d2d65f0a0d4
+SHA256: eef68e4084d84df91f104c9791a575f6515c4c8b4506091ebc39795bec92e037
+SHA512: aa3bdd90bb3a5fef2d12196a0415466d3278f43a9da40a94c8a60e9369515dcb6e6a787582188e8fb3c26251e23d0e33fad2fc13a216eea05f3d661a32b1793f
+Homepage: https://crctdd.github.io/repo/
+Description: MemTrim with selectable RAM-trigger optimization modes and cooldown settings.
+Name: MemTrim 自动优化
+Author: crctdd&mowang
+Icon: https://github.com/taikulayyds/icon/raw/refs/heads/mina/memtrim.png
+
+Package: com.crctdd.memtrim
+Architecture: iphoneos-arm64e
 Version: 0.1.2
 Section: 本命法器
 Maintainer: crctdd
@@ -1713,6 +1731,28 @@ Name: SneakyCam 隐私相机（视频静音）
 Author: Spark
 icon: https://huayuarc.github.io/icon/SneakyCam.png
 
+Package: com.huayuarc.sneakycam
+Architecture: iphoneos-arm64e
+Version: 2.2.5
+Section: 本命法器
+Maintainer: Huayuarc
+Depends: firmware (>= 15.0), firmware (<= 17.3.1), mobilesubstrate, preferenceloader
+Filename: debs/com.huayuarc.sneakycam_2.2.5_iphoneos-arm64e.deb
+Size: 119076
+MD5sum: 6f1c3929b85eb0e8a0a1ee818bdad865
+SHA1: 72a532d85ee09b3ea892fc5ec735b585369072d3
+SHA256: 90523d8186f4cd2d487081d8bfc027ffd8df820fec0a038a58da2644c94e913c
+SHA512: ab3b92d3b4e8e189773c2bb2d58efcdb490e02340cd868e85940bce080c7f0d500830b260fa51dde8f085092843edb180837c8ca96990d01096b09b64c682bab
+Description: 隐私相机（融合 ysxj 补丁版）
+ * iOS 15.0–17.3.1 全档适配（Dopamine/TrollStore rootless、RootHide、palera1n 均可用）
+ * 修复震动：CoreHaptics + UIImpactFeedback + 系统音三通道，锁屏/息屏/录像中都有效
+ * 修复息屏无法拍照/录像：后台相机授权补丁 + 音频会话常驻 + 息屏会话恢复
+ * 音量键双击拍照/录像，长按可设（默认长按音量+切前后摄）
+ * 录像中可切前后摄，多段录像自动合并，默认保存到系统相册
+Name: 隐私相机
+Author: Huayuarc,Spark
+icon: https://huayuarc.github.io/icon/SneakyCam.png
+
 Package: com.kernelrw.adytum
 Architecture: iphoneos-arm64
 Version: 1.0
@@ -1965,6 +2005,24 @@ MD5sum: 13a0b873c634a9e63ff68a2b80935782
 SHA1: 5241fdd83f0f8088f6cca8adfcb22daf549a35ed
 SHA256: 90e630e4bca47c908f62af68738fbaa8e0d1a08d881e188e98fe423cd64b2df6
 SHA512: 98489140da7255ce9bf051334780955848ae5661ba340d64fc953ed23d594a8e8f4f90184e138d40909442251678fc928f5442641f8a7b814cadeb28120e92d1
+Description: 触摸轨迹可视化
+Name: Taploom
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/taploom.png
+
+Package: com.mlgm.taploom
+Architecture: iphoneos-arm64e
+Version: 1.1.9
+Section: 本命法器
+Maintainer: mlgm
+Installed-Size: 1088
+Depends: firmware (>= 15.0), mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Filename: debs/com.mlgm.taploom_1.1.9_iphoneos-arm64e.deb
+Size: 186422
+MD5sum: ba505e1d59c591c11ee5be6409de40a1
+SHA1: 70713b23c5624b863a6ede258d41eab4b32d4a24
+SHA256: 2ca3759e2f750a2269d36a69c62f638e9f1c93c28d0e42ccef03ec00e462290d
+SHA512: 00625a18f5f57835645c3a80399959b05ebdd0c2121b5986fc36661647023172632e877b7eb9a6737e3e56f964e1f37abf5a76f0229223a7ff5aeaa4e19566e6
 Description: 触摸轨迹可视化
 Name: Taploom
 Author: mlgm
@@ -4110,6 +4168,23 @@ Tag: purpose::uikit, compatible::ios14
 Name: URL 管家
 Author: 来了老弟
 
+Package: cn.moxuan.proclens
+Architecture: iphoneos-arm64e
+Version: 1.2.25
+Section: 红尘琐事
+Maintainer: moxuan
+Installed-Size: 856
+Depends: firmware (>= 15.0)
+Filename: debs/cn.moxuan.proclens_1.2.25_iphoneos-arm64e.deb
+Size: 242462
+MD5sum: 86abc14482337b141aeeee7c75c2d5fe
+SHA1: 1cba79d21f65d7ad1db7d145485a7677486f1b78
+SHA256: 8dfeba8e382fbc8a4b4a0de0e22e3ce7c3c48cf4959b7d5c6d6d22a63ade0542
+SHA512: 859c8bd3cc01862c4486f3d2b6d9d6fb8615f765bcf2d7ebbb04f6399fb99887acf46b43555772b4898ccca7a9933bec13d0138f19d1cd02a6dfa4e20d432fb5
+Description: 现代化的进程查看器：实时 CPU / 内存、线程、打开的文件、端口与模块，支持结束、暂停进程。
+Name: ProcLens
+Author: moxuan
+
 Package: cn.therm120
 Architecture: iphoneos-arm64e
 Version: 6.6.6-2
@@ -4435,6 +4510,25 @@ SHA512: 322ff4730dd8bbf49b69482acb7e879f91152014479be52dde52af955f1d2569c0314b9f
 Description: 分屏，不必太复杂，一切从简即可。
 Name: floatingView 分屏
 Author: be-huge
+
+Package: com.binglan.snapframe
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: 红尘琐事
+Maintainer: 冰蓝
+Installed-Size: 2376
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/com.binglan.snapframe_1.0.0_iphoneos-arm64e.deb
+Size: 465644
+MD5sum: 9df1f7719517f69558c8ca42561e6ee2
+SHA1: 712efb26ec43a0a041a568870ff35777f5661e8b
+SHA256: 49170e601ab4dfff6de64b291d1a3e42ea34c6cbfddacf8915a2e191b42c0825
+SHA512: 3d76cc3edcf16ddf1eefbe3eabd6d3f83c200ba47f78d746bfd56a4c0f380b23251f9b4d3b4ee15c738dfe952d61fcbe3ba9fd24b1a2f0fed97cb8e834f1d06f
+Description: 全局水印纯净无授权版本
+Name: SnapFrame Lite
+Author: 冰蓝
+icon: https://huayuarc.github.io/icon/snapframe.png
 
 Package: com.crctdd.choicy-whitelist
 Architecture: iphoneos-arm64e
@@ -5534,6 +5628,24 @@ SHA512: 76f0cde03e3a82074f8592457be0668812b08f67eccba86808478a1f39dd49de1101fe10
 Description: 电池耗电分析：注入SpringBoard监控每App前台/后台运行时间与电量变化，估算每App耗电，显示电量历史与本次耗电统计
 Name: 电池耗电分析
 Author: yzdmm2024
+
+Package: com.ntonia.picsewcc
+Architecture: iphoneos-arm64e
+Version: 1.1.1+roothide
+Section: 红尘琐事
+Maintainer: Ntonia
+Installed-Size: 392
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.ntonia.picsewcc_1.1.1_roothide_iphoneos-arm64e.deb
+Size: 50980
+MD5sum: 1957c999a1ac9e0bc66565cc3b326947
+SHA1: cf52cde8e88b0c46bb2737699383d2c27d39cfbb
+SHA256: 67723b328dcc5966e60c2a53545e9d9b90cc40d18d515adcf563d0be4c94c57a
+SHA512: 8b69736246e07d36c37b548aff9d5f365b1d5d05e4a544fe17f33e1cd73b81a25e0823bc401e6bbf394bb4cfa2abc9fa425a5adbc7865f64abc2887fedfb158c
+Description: picsew长截图录屏cc模块，点击模块即可开始，第一次震动代表开始录制，第二次震动代表停止录制，等待Picsew软件弹窗即可（前提要有软件）。——————0.5秒后立即录制，为了避免录制到控制中心，帮你点击模块立即收回控制中心，可自行切换模块大小与素材
+Name: Picsew-cc模块
+Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
+Author: Ntonia
 
 Package: com.rain.rainmhz
 Architecture: iphoneos-arm64
@@ -7065,6 +7177,27 @@ Icon: https://owngoal-dev.github.io/Inspector/icon.png
 Depiction: https://owngoal-dev.github.io/Inspector/
 SileoDepiction: https://owngoal-dev.github.io/Inspector/depiction.json
 Author: OwnGoal Studio <not-gonna-reply@owngoal.dev>
+
+Package: xyz.cypwn.aemulo
+Architecture: iphoneos-arm64e
+Version: 1.2.5k
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 13.0)
+Conflicts: com.amywhile.aemulotrial, com.amywhile.aemulo
+Filename: debs/xyz.cypwn.aemulo_1.2.5k_iphoneos-arm64e.deb
+Size: 1565888
+MD5sum: 9a04c5ab001a77003244e63cbba954c9
+SHA1: fc9afceb0ab23041d8ee3a802a444403906d9f52
+SHA256: 8b6eb9a9151937e9b8725166928b1fba256b2b5e571b5a14c87c20c13ae382b0
+SHA512: 84e10d70c4f6cac235a4658de1a9b74583c1eedc256258ccf0942eee21733967afe721ffc61bf59d40e0417dc90ec54b4f40b7115f89fbceb51c5809c15af694
+Description: NFC Frickery
+Depiction: https://repo.cypwn.xyz/depiction/3749
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3749
+Icon: https://repo.cypwn.xyz/packages/Aemulo-Rootless/icon.png
+Name: Aemulo
+Author: Amy While
 
 Package: xyz.cypwn.aerial
 Architecture: iphoneos-arm64e
