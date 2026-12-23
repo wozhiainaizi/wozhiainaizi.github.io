@@ -256,6 +256,23 @@ Description: Record your phone calls like never before.
 Name: TrollRecorder JB
 Author: Lessica <82flex@gmail.com>
 
+Package: wiki.qaq.trapp.jb
+Architecture: iphoneos-arm64e
+Version: 4.8.2-3712
+Section: 初入仙途
+Maintainer: Lessica <82flex@gmail.com>
+Installed-Size: 61904
+Depends: firmware (>= 15.0), mobilesubstrate, com.opa334.libsandy
+Filename: debs/wiki.qaq.trapp.jb_4.8.2-3712_iphoneos-arm64e.deb
+Size: 15317340
+MD5sum: e2417a2258ffc76b42ea554a1ffdfce6
+SHA1: c620279ae197677309031253cbf2c449e02cf5ff
+SHA256: de4b775aaacafb52842b7a8d0badd92fa9316b555b330e4db241778a11884572
+SHA512: 5ba08cced6156b0523af43bbb41d9b0917e5db434b42fb06e711c23728875291befcc4d33ef7be430c95a110928a9c09169fc24725b1df242d6e4c80369495a7
+Description: Record your phone calls like never before.
+Name: TrollRecorder JB
+Author: Lessica <82flex@gmail.com>
+
 Package: com.rain.120hzstable
 Architecture: iphoneos-arm64e
 Version: 1.3.0+crack1
