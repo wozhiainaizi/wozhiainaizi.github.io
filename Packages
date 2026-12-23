@@ -5351,6 +5351,21 @@ Name: Actra
 Icon: https://mlgm66.github.io/icon/actra.png
 Author: mlgm
 
+Package: com.mlgm.clippa.shells
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: 红尘琐事
+Maintainer: mlgm
+Installed-Size: 31208
+Filename: debs/com.mlgm.clippa.shells_1.0_iphoneos-arm64e.deb
+Size: 30415212
+MD5sum: 5f5173d106fdbbe57920fcb7f410d6fb
+SHA1: 14115c5c9241775f44b8677188f0bb179187439b
+SHA256: 8b565bb1b9eccea197f2014960bb2f658ec2fcda0d8e9d4abf82f9c5877bb929
+SHA512: fdea95c487070b6faf3ed590ecc7b83ae17f602ebdd0febf31341149669d964e86b0dc33e7c4d89568d3f57dac285a0e553090b79fa4a3ddab6b63cc919a35a2
+Description: Clippa 带壳截图所使用的机壳图片
+Name: Clippa 图片资源包
+
 Package: com.mlgm.kayoko
 Architecture: iphoneos-arm64e
 Version: 5.1.2
