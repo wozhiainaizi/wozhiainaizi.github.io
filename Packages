@@ -4270,6 +4270,24 @@ Name: 稳帧温控120
 Author: haoge
 Icon: file:///Library/PreferenceBundles/therm120hz.bundle/icon@3x.png
 
+Package: cn.zqbb.hello.gitfari
+Architecture: iphoneos-arm64e
+Version: 1.1.6
+Section: 红尘琐事
+Maintainer: zqbb
+Installed-Size: 368
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 16.0)
+Filename: debs/cn.zqbb.hello.gitfari_1.1.6_iphoneos-arm64e.deb
+Size: 43684
+MD5sum: cc53a101aa62a034d6a06d69deb5ef7c
+SHA1: 5108f641cb655e85a5388e3906797ad29faf93e7
+SHA256: 23fbfad1e8b668f443431cb20c01822ed1678d28033ba2ba9cbaabff32034fb6
+SHA512: ceebe69bf20a819fcf193952919e6a8670b75040e3111e2a7385ff23d0836e190e263abce6dc61d50521f695d4ad1a0e629ffce051bef277170b2012818bc8f3
+Description: 修复旧版 Safari 打开 GitHub 仓库时内容加载不全、提交时间缺失和菜单无响应的问题。
+Name: Hello GitFari
+Author: zqbb
+SileoDepiction: https://apt.002599.xyz/web/cn.zqbb.hello.gitfari
+
 Package: cn.zqbb.hello.memorystatus
 Architecture: iphoneos-arm64e
 Version: 3.9.0-6
@@ -4463,6 +4481,27 @@ MD5sum: ea76c2b2c739b21aac6f080f657ef216
 SHA1: 0ce361cbf4d1b5aa6b61cac259da2b07bd1ef99d
 SHA256: f4a458b8dd347cb0dcaf861bef01de765d4d001f356cab6fc51d3efd862d7fd8
 SHA512: 617f828bb84c488d4fe8fb04eafdf71bd9585cbe53fcce78e0b4876d302ead381782dab2456fbfaf5529abc767b592c11fa3bb16713e17a95fbe6501ddb9feae
+Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
+ 支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
+ 除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
+ 动作支持系统内置操作、快捷指令、已安装应用、自定义终端命令、URL、屏幕亮度、媒体音量与铃声音量等；通过组合动作与顺序执行，可将多个操作整合成快捷流程，减少重复操作。
+ 多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
+Name: AxisKeyGesture (多维轴向按键手势)
+Author: aa22qq
+
+Package: com.aa22qq.axiskey
+Architecture: iphoneos-arm64e
+Version: 32.0.0
+Section: 红尘琐事
+Maintainer: aa22qq
+Installed-Size: 1912
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader
+Filename: debs/com.aa22qq.axiskey_32.0.0_iphoneos-arm64e.deb
+Size: 331206
+MD5sum: ea3542f55720f9d8e64ac7dd66a45be4
+SHA1: ad6dc04e40bedebb1d59f685041a85b7674137ef
+SHA256: 141be7d4dd02b08fa7a52af842409fead2b8dd133650f3654262381dff6973bd
+SHA512: 105264402d48f2126174000ac406a045e53f883d906fb1c8938c36d4085e0494884588f76a38f86c598e71f4a97bcd7b75b4d78326cf5082c704093841aaef50
 Description: 专注 iOS 操作自定义的增强插件，融合物理按键、方向识别、全屏手势与组合动作。
  支持电源键、音量加减键、Home 键等按键触发，并可为不同触发方式分别配置动作；还可根据设备方向（屏幕朝上/朝下、竖屏正立/倒置、横屏左右倾斜）让同一按键执行不同操作。
  除按键外，提供屏幕朝上/朝下、屏幕边缘滑动、底部上滑、状态栏手势等触发方式，并支持主屏幕 App 图标滑动、主屏幕手势及快捷悬浮面板管理。
@@ -5351,6 +5390,25 @@ Name: Actra
 Icon: https://mlgm66.github.io/icon/actra.png
 Author: mlgm
 
+Package: com.mlgm.actra
+Architecture: iphoneos-arm64e
+Version: 2.0.1
+Section: 红尘琐事
+Maintainer: mlgm
+Installed-Size: 4312
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.altlist, uikittools, launchctl
+Conflicts: com.example.actra-plugin
+Filename: debs/com.mlgm.actra_2.0.1_iphoneos-arm64e.deb
+Size: 911166
+MD5sum: 7921c3ece63f2a954bf899eef86b19f7
+SHA1: 074bc9336e9632069bd2a1ac20e3c0f693287940
+SHA256: a6e7f37d004bbc3baff3b374277a3fc1bd337be3e26b2eb04390ee28f79863fc
+SHA512: 51d2adba10425ef4712f05428abee8a833cbf48c4eca267d95db634d8e1659ffb3ba3e761b02643d85e38330ef20474c8126477cba6c5d2d9caa2abddffd9797
+Description: 手势与事件自动化工具
+Name: Actra
+Icon: https://mlgm66.github.io/icon/actra.png
+Author: mlgm
+
 Package: com.mlgm.clippa.shells
 Architecture: iphoneos-arm64e
 Version: 1.0
@@ -5365,6 +5423,25 @@ SHA256: 8b565bb1b9eccea197f2014960bb2f658ec2fcda0d8e9d4abf82f9c5877bb929
 SHA512: fdea95c487070b6faf3ed590ecc7b83ae17f602ebdd0febf31341149669d964e86b0dc33e7c4d89568d3f57dac285a0e553090b79fa4a3ddab6b63cc919a35a2
 Description: Clippa 带壳截图所使用的机壳图片
 Name: Clippa 图片资源包
+
+Package: com.mlgm.clippa
+Architecture: iphoneos-arm64e
+Version: 1.3.1
+Priority: optional
+Section: 红尘琐事
+Maintainer: mlgm
+Installed-Size: 5116
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader, com.opa334.ccsupport, com.mlgm.clippa.shells (>= 1.0)
+Filename: debs/com.mlgm.clippa_1.3.1_iphoneos-arm64e.deb
+Size: 807652
+MD5sum: d2a6c16d25f413bf805fb31da083cea2
+SHA1: 3bd06169ed36b7d0281ad72a48e77ad9001c5c56
+SHA256: 32f0bf14c2e863e010e7260ca7665094b91f99d435a9a9e7748011b40bb618d4
+SHA512: 901479f3f1180bab845a131e4a34af3c8570957f96f612cc7705d3b5b3fa8ae3fc988f0492c091d25fc093a84fdc451eb6c2314be22229fd443c06c52a8e44d8
+Description: 截图与悬浮贴图工具。
+Name: Clippa
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/clippa.png
 
 Package: com.mlgm.kayoko
 Architecture: iphoneos-arm64e
