@@ -7517,6 +7517,27 @@ Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
 Name: K2gecamen
 Author: mafu
 
+Package: xyz.cypwn.k2gecamen
+Architecture: iphoneos-arm64e
+Version: 1.1.6k
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Conflicts: com.m4fn3.k2gecamen
+Filename: debs/xyz.cypwn.k2gecamen_1.1.6k_iphoneos-arm64e.deb
+Size: 7606132
+MD5sum: b8dc607e3eeec22f3923239df25915c8
+SHA1: 773aa6cadbd2b409798289a72b0a60e1ae4cd895
+SHA256: f2edc77fcee32422ba65320900d8c312cc84f9629ae6ec2bb1d66dc67ccfb94c
+SHA512: 017a18ee6978e1731e2d9ce5b59b392fce1186383d91d486dded5c6ef06ff5bc9495afb7b4dacfd3dc6039b9e0d564cbd33aa18a800f8548550c64f78c027988
+Description: Capture moments with photos, videos, and audio in the background with ease.
+Depiction: https://repo.cypwn.xyz/depiction/3727
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3727
+Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
+Name: K2gecamen
+Author: mafu
+
 Package: xyz.cypwn.k2geisland
 Architecture: iphoneos-arm64e
 Version: 1.2.0k
