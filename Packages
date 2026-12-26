@@ -5481,6 +5481,27 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/kayoko.png
 SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.kayoko/depiction.json
 
+Package: com.mlgm.kayoko
+Architecture: iphoneos-arm64e
+Version: 5.1.3
+Section: 红尘琐事
+Maintainer: mlgm
+Installed-Size: 3910
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Replaces: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Filename: debs/com.mlgm.kayoko_5.1.3_iphoneos-arm64e.deb
+Size: 1013416
+MD5sum: eceed92d8c1ad19e7a17ba77a1c8f928
+SHA1: 76e4029fdf5b136654b4e25868199d958751e753
+SHA256: 870c5e83bc32edcf73804d1b78517c0c983cac79bfed7df1a8cd29caf5f374cc
+SHA512: 8325a07fe65937b1d7aa3d78d20e763045a3bf4dcc29d77d88924ae76914dc1efbc05f495b4daf920657b9c392a5f3ceece4678b400381e45ad357b3f9d35a36
+Description: 功能丰富的剪切板管理器，基于 Kayoko (乌龙版本) 进行修改
+Name: Kayoko
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/kayoko.png
+SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.kayoko/depiction.json
+
 Package: com.mlgm.prefnest
 Architecture: iphoneos-arm64e
 Version: 1.2.2
