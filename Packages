@@ -4287,6 +4287,28 @@ Name: 稳帧温控120
 Author: haoge
 Icon: file:///Library/PreferenceBundles/therm120hz.bundle/icon@3x.png
 
+Package: cn.tinyapps.renet
+Architecture: iphoneos-arm64e
+Version: 1.2.2
+Section: 红尘琐事
+Maintainer: BigBoss
+Installed-Size: 805
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 10.0), mobilesubstrate (>= 0.9.5000)
+Filename: debs/cn.tinyapps.renet_1.2.2_iphoneos-arm64e.deb
+Size: 220956
+MD5sum: 2a1407e62617fb901abfe2ace29e0e4a
+SHA1: 7a86bed6e04615020dc66dcf5055acc97f57663c
+SHA256: 0adcefd5e9c5b54d582f188fed7d0ad996e34b6a6ecdbc84b5118b924183254d
+SHA512: 4ca78984078c68c048ee09ef2752900878213987b3ca056fd0e1697786d84e519a69b33a649d8d01246c8b90a4d6e0611d664c1851fdd1f9b5cbfc04c00e5505
+Description: 修复国行设备越狱后 Sileo 等软件无法联网的问题
+Tag: purpose::extension
+Author: Tinyapps
+Name: 连个锤子 修复联网
+Sponsor: thebigboss.org
+dev: tinyapps
+Icon: https://TrollStoreX.Github.io/sileodepiction/Chuizi/icon.png
+
 Package: cn.zqbb.hello.gitfari
 Architecture: iphoneos-arm64e
 Version: 1.1.6
@@ -4607,6 +4629,24 @@ Description: 全局水印纯净无授权版本
 Name: SnapFrame Lite
 Author: 冰蓝
 icon: https://huayuarc.github.io/icon/snapframe.png
+
+Package: com.crctdd.audioboost
+Architecture: iphoneos-arm64e
+Version: 0.0.2
+Section: 红尘琐事
+Maintainer: crctdd
+Installed-Size: 1252
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.audioboost_0.0.2_iphoneos-arm64e.deb
+Size: 236226
+MD5sum: fe257f58ade71c9f20eddc4b17e8152a
+SHA1: be86f37c3e4f9d27bb69954b52abca97d83eebdb
+SHA256: 92afc0d794367d338fc85385a384801f85b9479fbaa0bb20ba3d999efc2bd130
+SHA512: 294464a6c0221e800ae2ba77c26e04a0ee072a3cc6993ccb3b5c3e319b39c71ba50198e53e8c125be45306f478156acf8c9dfdf94a7b5d22274d6f24a6093119
+Description: 音质增强：全局加入均衡器、预设、前置增益、耳机校准、响度补偿和限幅保护，扬声器、有线耳机、蓝牙分别保存 (支持iOS 15-17)
+Tag: supports::roothide
+Name: AudioBoost
+Author: crctdd
 
 Package: com.crctdd.choicy-whitelist
 Architecture: iphoneos-arm64e
@@ -7932,6 +7972,24 @@ SHA512: 43b4589a22ad4c6abed73a1417d331a6936daf49707e3122e23e7b44fb42e57bc0f876d5
 Description: Icon Effects for SnowBoard
 Name: SnowBoard Icon Effects Extension
 Author: Spark
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 1.1.2
+Section: 红尘琐事
+Maintainer: Ntonia
+Installed-Size: 34180
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/滚动长截图_1.1.2_RootHide.deb
+Size: 31638662
+MD5sum: 34306b9ba68fc71b6d97bcf2eab58164
+SHA1: 1b6c24b34c8ccb002505c6577bccb3af25ec9aeb
+SHA256: eda9b30ae65e49485118de1e6ffd43d8d0f0628372dc8acbdaaf4d80194f7f2c
+SHA512: 02a4d0cee15744619f4997fe878aaf7c5e6fc414754701af3a8c891df6079cce0a2aaf85dcbc5fd14e3b291ef509f8fc5e3f048f093f5ecdd193b50913e27a49
+Description: 启动方式：URL链接与控制中心模块，支持模块素材更换；内置picesw套壳素材204套
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
 
 Package: com.saoqiang.switchart
 Architecture: iphoneos-arm64e
