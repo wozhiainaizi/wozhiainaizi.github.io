@@ -7991,6 +7991,23 @@ Name: 滚动长截图
 Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
 Author: Ntonia
 
+Package: com.ntonia.scrollshotcc.mockups
+Architecture: iphoneos-arm64e
+Version: 1.0
+Section: 红尘琐事
+Maintainer: Ntonia
+Depends: firmware (>= 15.0)
+Filename: debs/滚动长截图套壳素材包-1.0-roothide.deb
+Size: 30705688
+MD5sum: 6e0c2ea840c92528f31273cf704ecae2
+SHA1: 95429c2d5a623e1d45fd3b8c13fc3ec42a373c20
+SHA256: cdadc4b249b1474ff88407289524d0fe46513d536312ce110842eef08e7c04a6
+SHA512: 5aa1a100d6878b2673fc5f4668288b4a4f31896bde366ea6549e5a57ef97cee5e05c2e0131de28fe65497f30cf6e9151d666b1aa1dc480cedd2b99d9abecdda5
+Description: picesw204 款真机套壳素材资源包（需配合「滚动长截图」插件 ）
+Name: 滚动长截图套壳素材
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+
 Package: com.saoqiang.switchart
 Architecture: iphoneos-arm64e
 Version: 0.1.3-13
