@@ -2013,6 +2013,26 @@ Name: AppData
 Author: Fouad Raheb <support@fouadraheb.com>
 Icon: https://mlgm66.github.io/icon/appdata.png
 
+Package: com.mlgm.appdata
+Architecture: iphoneos-arm64e
+Version: 1.4.0
+Section: 本命法器
+Maintainer: mlgm
+Installed-Size: 1240
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: com.fouadraheb.appdata
+Replaces: com.fouadraheb.appdata
+Filename: debs/com.mlgm.appdata_1.4.0_iphoneos-arm64e.deb
+Size: 217532
+MD5sum: 6a37b863e50bc68ab5605f65cf9c6e31
+SHA1: 5e817352646d7108f8522dec13fad28770c0368f
+SHA256: 6858cd230c797d69aa3aa88e7851a3a8183112b75f8bc581810b5f5b1735108e
+SHA512: 4d70d8c13bb5880336ab948beeb6a50757fc78b6876653cee3611142b8f862ad599dcf0195397d37e57ad5e3d4b86a744556ee518b3b851b26bb259426774676
+Description: 上滑或长按桌面图标，即可查看和管理应用数据，清理缓存并自定义图标与名称。
+Name: AppData
+Author: Fouad Raheb <support@fouadraheb.com>
+Icon: https://mlgm66.github.io/icon/appdata.png
+
 Package: com.mlgm.taploom
 Architecture: iphoneos-arm64e
 Version: 1.1.7
@@ -4152,6 +4172,28 @@ Description: A modified TrollStore by iosdump for jailbroken iOS
 Name: TrollStore Lite 白巨魔
 Author: opa334&iosdump
 
+Package: ai.akemi.appsyncunified
+Architecture: iphoneos-arm64e
+Version: 116.0
+Section: 红尘琐事
+Maintainer: Karen/あけみ <karen@akemi.ai>
+Installed-Size: 700
+Provides: appsync, net.angelxwind.appsyncunified
+Depends: firmware (>= 5.0), mobilesubstrate (>= 0.9.5100), firmware (<= 18.2)
+Conflicts: us.hackulo.appsync50, us.hackulo.appsync50plus, com.hackyouriphone.appsync7, com.teiron.ppsync, appsync50plus2.25pp, com.linusyang.appsync, com.sull.appsyncunified, com.sull.appsyncunifiedbeta, com.xsellize.appsync50, com.xsellize.appsync50plus, appsync50plus.178, appsync50plus2.178, cydia.net.angelxwind.appsyncunified, com.ifucker.appsync, com.sexyphonetech.appsyncunified, appsyncunifiedofficial, org.digbick.asufixed, cn.mingmei.asu623517234615234813, technology.goated.appsync, technology.goated.appsyncunified, vaginalfisting.appsynctool, science.xnu.substitute, akemi.appsink, akemi.appsyncunifed, akemi.appsyncunifed2, akemi.appsyncunifedpatched, appsyncpatched, appsyncrootless, weaponized.autism.technology.appsyncunified, ellekit (<< 1.1)
+Replaces: us.hackulo.appsync50, net.angelxwind.appsyncunified
+Filename: debs/ai.akemi.appsyncunified_116.0_iphoneos-arm64e.deb
+Size: 53712
+MD5sum: e4ad9d1627719b92a94cc74c4d35bf04
+SHA1: a59027d8089cca6cb9366cfdf784e772b95b7c9e
+SHA256: a6359a79568471da3ff101e0cb71b28b028e8a134e0074d01ef7c7ef46a33656
+SHA512: 99e2f452de346881609eec4c9967fb7f2170e4976e16e7387b047cd5eb892a18cf10524c7dd1726835f1fd2ee369295ceb57da88f619c9b16821623219cc432e
+Homepage: https://cydia.akemi.ai/
+Description: Enables the ability to install unsigned/fakesigned iOS applications.
+Depiction: https://cydia.akemi.ai/?page/ai.akemi.appsyncunified
+Name: AppSync Unified
+Author: Karen/あけみ, Linus Yang <karen@akemi.ai>
+
 Package: com.eolnmsuk.antidarksword
 Architecture: iphoneos-arm64e
 Version: 4.9.3
@@ -4548,6 +4590,26 @@ Description: 专注 iOS 操作自定义的增强插件，融合物理按键、�
  多种设置入口与动作组合方式可按个人习惯灵活配置，让按键、方向识别与各类手势相互配合，打造更符合个人习惯的 iOS 操作体验。
 Name: AxisKeyGesture (多维轴向按键手势)
 Author: aa22qq
+
+Package: com.Axs.dynamicfx
+Architecture: iphoneos-arm64e
+Version: 1.0.8
+Section: 红尘琐事
+Maintainer: 冰蓝
+Installed-Size: 676
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)
+Filename: debs/com.axs.dynamicfx_1.0.8_iphoneos-arm64e.deb
+Size: 140422
+MD5sum: b9e2b1c41759b4d01a00a8e5dce074f8
+SHA1: 8ff6d8a3e25526485569d08274fa24ec3ceee62c
+SHA256: 03a9d079bfe8a405519488f7323b7428e5767e90a0473ac053454b6ee9072101
+SHA512: 0555a8a1fcce7793936959c3673efc993b33e0036a89022c5a684f4e8f55cffa6eef70488446d047a57f7ab64f7757028be438d8f54ec6cb4a1a609db33974c7
+Description: 视频岛纯净无授权版
+Name: DynamicFX
+Author: 冰蓝
+Icon: https://axs66.github.io/pro/icon/dynamicfx.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/dynamicfx/js.json
 
 Package: com.Axs.glasssuitex
 Architecture: iphoneos-arm64e
@@ -6788,6 +6850,69 @@ Name: Hello Snapper3
 Author: zqbb
 SileoDepiction: https://rootless.002599.xyz/web/com.zqbb.savephotos
 
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.4.12
+Section: 红尘琐事
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 15565
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/dev.px86.encore-lite_0.4.12_iphoneos-arm64e.deb
+Size: 2716456
+MD5sum: f08e40f6813536cff731af4a1de79ca4
+SHA1: 0fdbb3786dd17ce957fb6c604751d694b17f5db2
+SHA256: 5eaf622db1de78422675954141cc51b887677c9513cab802f06fdae2c0516d38
+SHA512: 945bab4d522abb3f2385e771388028176e5fc5ad6fb550897eb25122e6fab99eb6894c420d89a9a6990724179fdb5c8be6e8797c0bd6ba735645ae21a7438d93
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.4.13
+Section: 红尘琐事
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 16239
+Depends: firmware (>= 16.0), firmware (<< 17.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/dev.px86.encore-lite_0.4.13_iphoneos-arm64e.deb
+Size: 2809352
+MD5sum: 79d8686bb90f5fb850391eec6d0465dc
+SHA1: ccb5974be9b3f75fa31f3fe8dddc0810531310c1
+SHA256: 32b456661a04efc46c532a9176071afbcb85d3473f1e356d941195a7667ac51a
+SHA512: 5b0e2000e55b542872861273f714e6db89e84f20825545cbb1085891f61bc47773e10b569b7136c412a5f6b67febb7211d58abef790b23c6330c493787355391
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.4.14
+Section: 红尘琐事
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 17185
+Depends: firmware (>= 16.0), ellekit, ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Filename: debs/dev.px86.encore-lite_0.4.14_iphoneos-arm64e.deb
+Size: 2883332
+MD5sum: 6e8a39f72ca2dddf97d2a16470baed8d
+SHA1: 3ae1337c9ad35556857271784dd141521ee4473c
+SHA256: 5344599f19a6c7f964d73862215358b6267d397d5a79a734f1e83f55a9ac1b84
+SHA512: fa4c783b0f1b6cf03087411c253e0fe768a13d560e02fa38f3cd22443f1203570e875eca45df27e4c984261b997fa1a0e706f91645d4583ee8a3e0d2c91389ae
+Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
+ Get an app from the App Store as usual. Encore Lite lets iOS 16 install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
 Package: dylv.liquidass.zh-hans
 Architecture: iphoneos-arm64e
 Version: 0.0.9a
@@ -7972,6 +8097,24 @@ SHA512: 43b4589a22ad4c6abed73a1417d331a6936daf49707e3122e23e7b44fb42e57bc0f876d5
 Description: Icon Effects for SnowBoard
 Name: SnowBoard Icon Effects Extension
 Author: Spark
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 1.1.3
+Section: 红尘琐事
+Maintainer: Ntonia
+Installed-Size: 1092
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/滚动长截图-1.1.3-隐根.deb
+Size: 369532
+MD5sum: cfb3a4f49d2f0891cd90e1abed563df6
+SHA1: ab0ab8de18a66da5db690c26387b88679810592e
+SHA256: a069c3d82d92bcd17a5874612e4eae0763822dedb7130dee1fd225b7f0fba060
+SHA512: 80eca20738a45448992a30d8770bbc97039a885ac85c4ad8e663a00851eb3c520bf76ad85581f0c0c306a5e98baaaeec740a540395a9d98efa6a580e831c5583
+Description: 启动方式：URL链接、控制中心模块、实体按键。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
 
 Package: com.ntonia.scrollshotcc
 Architecture: iphoneos-arm64e
