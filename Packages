@@ -6913,6 +6913,29 @@ Description: Run App Store apps that need iOS 17 or 18 on iOS 16.
 Name: Encore Lite
 Author: px86
 
+Package: dev.px86.encore-lite
+Architecture: iphoneos-arm64e
+Version: 0.5.5
+Section: 红尘琐事
+Maintainer: px86 <68357832+px86-dev@users.noreply.github.com>
+Installed-Size: 42891
+Depends: firmware (>= 16.0), ellekit (>= 1.2), ai.akemi.appsyncunified | xyz.cypwn.appsyncunified | net.angelxwind.appsyncunified | com.dao.appsyncunified, ldid, launchctl
+Conflicts: dev.px86.encore-lite17
+Replaces: dev.px86.encore-lite17
+Filename: debs/dev.px86.encore-lite_0.5.5_iphoneos-arm64e.deb
+Size: 4833412
+MD5sum: f520192cf950cfef50f7ed3cecd9c624
+SHA1: 7e6488150bd728fbe0c3dd0aebe876df51ac3735
+SHA256: d193c611f4de2ae482e19486509e3ddc67d13cc2be2e33649f3a6f866c2d1387
+SHA512: 6d7b3c8dd7230366e0be7ff9840c581c01cc1abf7bbdb975f212a657e5fc118249f261558de373be396f5f84a45eb4d1a27c6477f5f4cd73253a96fee7877078
+Description: Run App Store apps that need a newer iOS, up to iOS 18.
+ Get an app from the App Store as usual. Encore Lite lets your iPhone install it,
+ then adapts it on the phone so it opens. This takes a moment after each
+ install or update, and opening the app before that says so. Not every app
+ works.
+Name: Encore Lite
+Author: px86
+
 Package: dylv.liquidass.zh-hans
 Architecture: iphoneos-arm64e
 Version: 0.0.9a
