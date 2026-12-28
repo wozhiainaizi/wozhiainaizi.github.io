@@ -8159,6 +8159,24 @@ Author: Ntonia
 
 Package: com.ntonia.scrollshotcc
 Architecture: iphoneos-arm64e
+Version: 1.1.6
+Section: 红尘琐事
+Maintainer: Ntonia
+Installed-Size: 2180
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/滚动长截图-1.1.6-roothide_5.deb
+Size: 893434
+MD5sum: 5cf390a2d87a77b1875d2d4f7860ac0f
+SHA1: 8417dd265b258f85fe9babfc3ffb559b913b64ae
+SHA256: de14bef3c90749191022c0a152d707b19f37252764454406550058fa25fd459a
+SHA512: a2d1f772014d09e68d63c2f364b2953d923095834ab4f850b86fa06d1d95c5cb31f399572629fc9c94753bf1ff105f904f69d6778cea6beed83ca30414ea8802
+Description: 启动方式：URL链接、控制中心模块、实体按键。点击长截图预览进入编辑界面
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
 Version: 1.1.2
 Section: 红尘琐事
 Maintainer: Ntonia
@@ -8232,4 +8250,38 @@ Name: DynamicNotLand隐藏灵动岛
 Author: Nathan
 Sponsor: Ant 蚂蚁源™ <https://apt.cydia.pro/>
 Icon: file:///Applications/Cydia.app/Sections/Tweaks.png
+
+Package: com.codex.volumesafemode
+Architecture: iphoneos-arm64e
+Version: 1.0.3
+Section: 红尘琐事
+Maintainer: Codex
+Installed-Size: 72
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate (>= 0.9.7000)
+Filename: debs/音量键安全模式_1.0.3_音量减_RootHide_arm64e.deb
+Size: 3724
+MD5sum: 77230a507f404458a3e2b690932a2bb3
+SHA1: 073a47b73e72d7e88704648bdf6d7f60ae6a3e71
+SHA256: fef38d38829c4598ed78b2c711574508a9e9cf87e1d2129284e3d28526cda082
+SHA512: 720209bc417cb0cd2c6557c31075097f5df8182bb17172305ba5f060fbd8ae9939075e724113cfb0d0d6e7df0d3c91c4c7c8c9ded71ef392bdd230e52803761f
+Description: 在 SpringBoard 可响应时，长按音量减约 3 秒，触发越狱环境的 SpringBoard 安全模式恢复流程。
+Name: 音量键安全模式
+Author: Codex
+
+Package: com.codex.volumesafemode
+Architecture: iphoneos-arm64e
+Version: 1.5.0
+Section: 红尘琐事
+Maintainer: Codex
+Installed-Size: 72
+Depends: firmware (>= 15.0), ellekit | mobilesubstrate (>= 0.9.7000)
+Filename: debs/音量键安全模式_1.5.0_仅触发无面板_RootHide_arm64e.deb
+Size: 4082
+MD5sum: 1b19047b9970e17648ba5213f172ca30
+SHA1: 5a72fb31205c3ed63f62b8817e80e6389c505969
+SHA256: 5cdf7d8f15619536c98ec3298179ac1f3ab22daeba7321e2c529dbb2ffafa388
+SHA512: 3138319fa8ace06617ebbe9a2d8a48c837ecc939b0a00224432f0d3f7422a46f6948684bf281be6847f3fe7f81048dea3ebee99396ee8261cd610e2bf699b4b9
+Description: 常开。实体长按音量加约 3 秒请求越狱环境进入安全模式；不含设置面板或开关。
+Name: 音量键安全模式
+Author: Codex
 
