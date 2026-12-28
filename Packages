@@ -1465,6 +1465,23 @@ Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
 Name: ShortBar
 Author: crctdd
 
+Package: com.crctdd.shorbar
+Architecture: iphoneos-arm64e
+Version: 1.0.9
+Section: 本命法器
+Maintainer: crctdd
+Installed-Size: 904
+Depends: mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.shorbar_1.0.9_iphoneos-arm64e.deb
+Size: 158134
+MD5sum: c30fdc026b853c4da67508520df30d51
+SHA1: dee8f24e2d279505292d4119a98caa3be1a1bd07
+SHA256: b2a6edd51758a472648a46011097193fec6b741bf035958fc6e9fc16d91242cd
+SHA512: 88086f9404b9af3c3bda1513c0979512f0c853a955b339592e982d73a41a577aa5aa278daa3b5f0baabfc8fa0b15356fee8cbccdccd85433d3ea91dcccb497c2
+Description: 让小白条缩短的轻量插件 (支持iOS 15-17)
+Name: ShortBar
+Author: crctdd
+
 Package: com.crctdd.stayalivelite
 Architecture: iphoneos-arm64e
 Version: 0.3.0
