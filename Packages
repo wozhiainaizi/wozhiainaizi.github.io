@@ -1342,6 +1342,24 @@ Icon: https://huayuarc.github.io/icon/DynamicFX.png
 
 Package: com.charlieleung.trollopenjb
 Architecture: iphoneos-arm64e
+Version: 2.0.2-4
+Section: 本命法器
+Maintainer: 小菜 <xiaocai@local>
+Installed-Size: 2141
+Depends: ellekit, preferenceloader
+Filename: debs/com.charlieleung.trollopenjb-2.0.2-4-roothide.deb
+Size: 549320
+MD5sum: 8e0e10bc612abac6a282b44d41a8cfdd
+SHA1: 0b8b5087bd3a62a97994560b1eda1ead7fb97440
+SHA256: da6dfb857f4cbcfc337d15b873ade16d66601e6439878a3b9c3490c158f9978e
+SHA512: 4c11586ab7870e24b421f9e1f364c963272932a8a7819c083056c54a071c18672993c0d6b0662fe12899c9b364940d30de26c768f92db6121f0e286ff798080d
+Description: TrollOpen 的越狱版本，支持 ios16 及以上。
+Name: TrollOpen 分屏
+Author: 小菜
+Icon: https://axs66.github.io/pro/icon/trollopen.png
+
+Package: com.charlieleung.trollopenjb
+Architecture: iphoneos-arm64e
 Version: 1.3.17
 Section: 本命法器
 Maintainer: Charlie Leung
