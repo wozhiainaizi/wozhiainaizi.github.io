@@ -3869,6 +3869,27 @@ Author: Jonathan Winger Lang <jontelang@gmail.com>
 Name: InstaLauncher 2 快捷应用
 icon: https://huayuarc.github.io/icon/Icon-small.png
 
+Package: xyz.cypwn.k2gecamen
+Architecture: iphoneos-arm64e
+Version: 1.1.6k
+Section: 红尘琐事
+Maintainer: CyPwn
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
+Conflicts: com.m4fn3.k2gecamen
+Filename: debs/K2gecamen_1.1.6k_arm64e.deb
+Size: 3470576
+MD5sum: 41f7f0dc8110deebefcf34f7cb00e4be
+SHA1: 7bed9165c67ee73cc806d2477f6be264ec82cdc8
+SHA256: 33c4c8972d755ab66b34fbb2b02d3302e8e887321d4265faeec982c095f4fe9e
+SHA512: 86afea9f0dd4dffa08342b389b559049bbd8fba3ae26689f12580b6790e8972fc76d3da14c81fc9acc5522ecbc28f92621085030c10bb1135be67e86713df1f9
+Description: Capture moments with photos, videos, and audio in the background with ease.
+Depiction: https://repo.cypwn.xyz/depiction/3727
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3727
+Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
+Name: K2gecamen
+Author: mafu
+
 Package: com.m4fn3.mikkyy
 Architecture: iphoneos-arm64e
 Version: 1.0.1
@@ -7754,27 +7775,6 @@ MD5sum: f32f276d439c8a9a16ecac34b111771c
 SHA1: a52587b87d7f46db15ccc353ed43e9dfbf504dbb
 SHA256: e72d24f9c4f6a81d49eb6f7bcaca32e3743f295dd4a27a0cf13605d8f93aabda
 SHA512: 6263112e13426056745a298b97b2c219ff9a68f89a4a06eb827d7a6c6f8c10904195713f8293be83c55caebf90b58290996ae868ee870ab1341d333ecdbd1379
-Description: Capture moments with photos, videos, and audio in the background with ease.
-Depiction: https://repo.cypwn.xyz/depiction/3727
-SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3727
-Icon: https://repo.cypwn.xyz/packages/K2gecamen-Rootless/icon.png
-Name: K2gecamen
-Author: mafu
-
-Package: xyz.cypwn.k2gecamen
-Architecture: iphoneos-arm64e
-Version: 1.1.6k
-Section: 红尘琐事
-Maintainer: CyPwn
-Pre-Depends: rootless-compat(>= 0.9)
-Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
-Conflicts: com.m4fn3.k2gecamen
-Filename: debs/xyz.cypwn.k2gecamen_1.1.6k_iphoneos-arm64e.deb
-Size: 7623512
-MD5sum: ec9ee115291951ea9bfc1b1d1f49c3cf
-SHA1: 8ba38c9bcb9233cdfc87d76d283a7618d5355970
-SHA256: 86c2105184572ef04d61553c7e343e0e031617e98fd1824e82964f0875d1ec4c
-SHA512: 0cdf29c9b2658c81552f6c898a471311a267aa238b864c6a0fe582397e2c513a0ccacd5f87e5a18c8ca3f800beb44eab20175f3669cd0dbead2a02be8f8e9862
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Depiction: https://repo.cypwn.xyz/depiction/3727
 SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3727
