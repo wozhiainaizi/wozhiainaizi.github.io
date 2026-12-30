@@ -5740,16 +5740,16 @@ Architecture: iphoneos-arm64e
 Version: 5.1.6k
 Section: 红尘琐事
 Maintainer: mlgm
-Installed-Size: 3860
+Installed-Size: 3876
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist
 Conflicts: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
 Replaces: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
 Filename: debs/com.mlgm.kayoko_5.1.6k_iphoneos-arm64e.deb
-Size: 999916
-MD5sum: 48089a797e37b85f2bf73dc1dd9a3ac6
-SHA1: f160486ee3b14cd554e9995e00ccde650e294561
-SHA256: f0c196ab76b064a9f505bf6d30e608755251c4ea7af4590511b4315705f4eda9
-SHA512: 60344507b6812313dca696a6bca1ecd9af0c1338102365ff75e71fa33a4a46fe0152d65f0ed6c18aeb4bf88f6cc73ed3c2f3e2caa696555b68373e9de62fa685
+Size: 1002464
+MD5sum: 4e0a21eea12fe0e3dad4d87d627f2b3e
+SHA1: 5d9aa6906db2fb332c2228a6c95828e57d7a31a0
+SHA256: bf29181fe971d7d2d078c3e37feffb310715e74169f3f66306de50c5fee933ef
+SHA512: b85acbb4eebd5a88422fe282ffbefc191c6a1ff9312290f3e6a9d3496cb134015d15549c09297749b2d21266c5b4868934c2b1dc84624f43b9bc6f17bb4afd83
 Description: 功能丰富的剪切板管理器，基于 Kayoko (乌龙版本) 进行修改
 Name: Kayoko
 Author: mlgm
