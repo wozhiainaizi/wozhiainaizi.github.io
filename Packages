@@ -8199,6 +8199,29 @@ Icon: https://repo.cypwn.xyz/packages/Snapper3QoLFixes-Rootless/icon.png
 Name: Snapper 3 QoL Fixes
 Author: zqbb & SquidForce
 
+Package: xyz.cypwn.swipedeck
+Architecture: iphoneos-arm64e
+Version: 0.7.0-43k
+Section: 红尘琐事
+Maintainer: CyPwn
+Provides: com.zooah.swipedeck
+Pre-Depends: rootless-compat(>= 0.9)
+Depends: firmware (>= 15.0), preferenceloader
+Conflicts: com.zooah.swipedeck
+Replaces: com.zooah.swipedeck
+Filename: debs/xyz.cypwn.swipedeck_0.7.0-43k_iphoneos-arm64e.deb
+Size: 8460512
+MD5sum: fe1fb9ee96b72385d2ead49101a60410
+SHA1: 15bc9204696e0aa2dc3201058e62bd26fa200d9c
+SHA256: 94f077c41a79eb6b1a63f3f36f0ff130cef1f8e54e041da5d5a3e6e0b1057d2b
+SHA512: 94fdde5a41bcc75f9b9a10abfa2a2153666cde9526c657e19471f91e3e042432f6e37f27e7b209974c30f6783be40ba8acbccf06873fb3166032b8c6afa7abd7
+Description: Quick action panel accessible by swiping up from the bottom-right corner. Customizable buttons for Resping, WeChat Pay, Alipay, Lock Screen, Calculator, and more.
+Depiction: https://repo.cypwn.xyz/depiction/3790
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3790
+Icon: https://repo.cypwn.xyz/packages/SwipeDeck-Rootless/icon.png
+Name: SwipeDeck
+Author: zooah212
+
 Package: xyz.cypwn.velvet2
 Architecture: iphoneos-arm64e
 Version: 2.1.2
