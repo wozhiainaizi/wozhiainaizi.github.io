@@ -35,6 +35,25 @@ Icon: https://github.com/roothide/RootHidePatcher/blob/master/derootifier-2-modi
 Depiction: https://github.com/roothide/RootHidePatcher
 Support: https://github.com/roothide/RootHidePatcher
 
+Package: com.roothide.patcher
+Architecture: iphoneos-arm64e
+Version: 2.1.5
+Section: 初入仙途
+Installed-Size: 2476
+Depends: firmware (>= 15.0), libxar1, ldid, file, dpkg, gawk, plutil(>= 0.2.2-1), uikittools(>= 2.1.6-4)
+Filename: debs/com.roothide.patcher_2.1.5_iphoneos-arm64e.deb
+Size: 894740
+MD5sum: 328186290f25afba4e985ae488e0f435
+SHA1: eb0cf29b38add5d4f34dd8d6a161a46d738de754
+SHA256: 8212edb9580f76e4bd4d7b704f3f29ecfbca39605d1d92b465417ec8efaf3356
+SHA512: c75d39488de9f7e22fac7cf117279b694a07c8fef4bdc567e05f31b7c8a4658e6125358f081968e8b4b3ed806c0f6ee582ce9a9f967437dfbb4a4894df779efa
+Description: 插件转换器，将插件转换成隐根版本，这款转换器将英文改成中文
+Name: Patcher-中文版
+Author: roothide
+Icon: https://github.com/roothide/RootHidePatcher/blob/master/derootifier-2-modified.png?raw=true
+Depiction: https://github.com/roothide/RootHidePatcher
+Support: https://github.com/roothide/RootHidePatcher
+
 Package: com.tigisoftware.filza64bit
 Architecture: iphoneos-arm64e
 Version: 4.0.1-4~roothide
@@ -4769,6 +4788,24 @@ Name: SnapFrame Lite
 Author: 冰蓝
 icon: https://huayuarc.github.io/icon/snapframe.png
 
+Package: com.binglan.snapframe
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: 红尘琐事
+Maintainer: 冰蓝
+Installed-Size: 2272
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Recommends: com.opa334.ccsupport
+Filename: debs/com.binglan.snapframe_1.0.2_iphoneos-arm64e.deb
+Size: 436992
+MD5sum: 2307cde22f9682e9b1a900cdf434bb05
+SHA1: 3f30cc60156325e77df4150f2f9393685239c842
+SHA256: 36c2b8d78331cea771ed078d9c71b4cce06b26f42c5809542076a44030672385
+SHA512: b46b661fd4821a2708128d2d4edb50f828d6e48d99cfdee2cdfe22a265a2011e6075472df21bc684bd7828bc0b77de71902004669cac64055d7a325325190f10
+Description: 全局水印纯净无授权版本
+Name: SnapFrame Lite
+Author: 冰蓝
+
 Package: com.crctdd.audioboost
 Architecture: iphoneos-arm64e
 Version: 0.0.2
@@ -4930,6 +4967,44 @@ SHA512: 59a602fed83acb4334cfad79f9e15588358dde7aa66a818bcc9a23d5749b56a767ae7b2c
 Description: 系统相册增加视频进度条 (支持iOS 15-17)
 Name: 系统相册视频进度条
 Author: crctdd
+
+Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: 红尘琐事
+Maintainer: crctdd
+Installed-Size: 5956
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.siripromax_1.0.0_iphoneos-arm64e.deb
+Size: 1221700
+MD5sum: 503d443b6f336053390e5fb50e7a3833
+SHA1: 1948bb4e7fd8d907f1e2bf935e96c0327b4f1724
+SHA256: e63e1749c874bf3ceb9d915603425231d1a5945f0861b4df97e03d1ea7c66526
+SHA512: 6d9943355d4099000fed5bc2bd30253e22228603665bc489d2e15a15d3c195f9cb316de10626d187e701ce7c058f9e725774aa98bbd76456230d4e3b56b48990
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
+
+Package: com.crctdd.siripromax
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Section: 红尘琐事
+Maintainer: crctdd
+Installed-Size: 7272
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/com.crctdd.siripromax_1.0.2_iphoneos-arm64e.deb
+Size: 1381900
+MD5sum: 1f7fd3634197c869c8d47173ee5c22c5
+SHA1: 5284dffede7a243097117e5e19fb45e358a75973
+SHA256: 33180d16a65de6061cc9cb5bd07ebcd6cab1d4e790570b649e7b9701e2f5cb3b
+SHA512: db31d0be842d81af9f329db2d87b8d389416d501125b86f270bd877a145ddb5b7e00b0888da7b4a205ecdf470bc0afa02bbba60bae9265e61162e476e035d1dd
+Description: 让Siri接入AI (支持iOS 15-17)
+Tag: supports::roothide
+Name: SiriProMax
+Author: crctdd
+Icon: https://raw.githubusercontent.com/crctdd/iconx/refs/heads/main/tweak-icon/siripromax.png
 
 Package: com.cydia.love.volume-manager-Rootless
 Architecture: iphoneos-arm64e
@@ -5660,6 +5735,27 @@ Author: mlgm
 Icon: https://mlgm66.github.io/icon/kayoko.png
 SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.kayoko/depiction.json
 
+Package: com.mlgm.kayoko
+Architecture: iphoneos-arm64e
+Version: 5.1.6k
+Section: 红尘琐事
+Maintainer: mlgm
+Installed-Size: 3860
+Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader, com.opa334.altlist
+Conflicts: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Replaces: codes.aurora.kayoko, dev.traurige.kayoko, com.82flex.kayoko, com.skypain.kayoko, com.dao.kayoko, xyz.cypwn.kayoko
+Filename: debs/com.mlgm.kayoko_5.1.6k_iphoneos-arm64e.deb
+Size: 999916
+MD5sum: 48089a797e37b85f2bf73dc1dd9a3ac6
+SHA1: f160486ee3b14cd554e9995e00ccde650e294561
+SHA256: f0c196ab76b064a9f505bf6d30e608755251c4ea7af4590511b4315705f4eda9
+SHA512: 60344507b6812313dca696a6bca1ecd9af0c1338102365ff75e71fa33a4a46fe0152d65f0ed6c18aeb4bf88f6cc73ed3c2f3e2caa696555b68373e9de62fa685
+Description: 功能丰富的剪切板管理器，基于 Kayoko (乌龙版本) 进行修改
+Name: Kayoko
+Author: mlgm
+Icon: https://mlgm66.github.io/icon/kayoko.png
+SileoDepiction: https://mlgm66.github.io/depictions/com.mlgm.kayoko/depiction.json
+
 Package: com.mlgm.prefnest
 Architecture: iphoneos-arm64e
 Version: 1.2.2
@@ -5956,6 +6052,80 @@ Description: picsew长截图录屏cc模块，点击模块即可开始，第一�
 Name: Picsew-cc模块
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
 Author: Ntonia
+
+Package: com.ntonia.screenshottools
+Architecture: iphoneos-arm64e
+Version: 1.0.1+roothide
+Section: 红尘琐事
+Maintainer: Ntonia
+Installed-Size: 3492
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
+Recommends: com.opa334.ccsupport
+Conflicts: com.netskao.screenshottools
+Replaces: com.netskao.screenshottools
+Filename: debs/com.ntonia.screenshottools_1.0.1_roothide_iphoneos-arm64e.deb
+Size: 1805726
+MD5sum: 56329b2f44dae47125c0399b9c79b902
+SHA1: 186419717e937ea68dc8cab241700ab03009461c
+SHA256: 329eb98c7d805f6ca1fe042a67e8af8f64f349c7908ea69ddf84c842aeabf4c6
+SHA512: 7533ec17afa4482f623a0b4abe58feb9d678ebf07c049bb3cefbef3bbc2d8313049e9ca1f5d416fbdacd2cd5993e82fa711c54d6da6ff0e5a37468b4edf5bf45
+Description: 截图预览工具，有套壳、水印、编辑、拼图、长截图，录屏添加BGM等功能。作者Ntonia很懒，有问题反馈，有空再修复。
+Name: 截图工具
+Author: Ntonia
+Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
+
+Package: com.ntonia.scrollshotcc.global
+Architecture: iphoneos-arm64e
+Version: 2.1
+Section: 红尘琐事
+Maintainer: 夕熙
+Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0)
+Filename: debs/com.ntonia.scrollshotcc.global_2.1_iphoneos-arm64e.deb
+Size: 1094616
+MD5sum: 55632a2d0402ce304d740fe957fd03b3
+SHA1: fae3da3a26944073110bcb828486e4198f8c92ab
+SHA256: c8d6b2580af5dbb3959dd76f6986971213c78568490fbc0ff94740ff86a397f6
+SHA512: ce7f1dce80f7f3fd206a16b60261456a4b3ac1043f9cc587afa5a69d022759eee90691420e6ef1c954d2c393d794bd1fa912fa1be726c9544de36b312f796808
+Description: 注入任意 App 的滚动长截图，单指长按/摇一摇/三指双击触发/快捷指令URL
+Name: 滚动长截图-注入版
+Author: 夕熙
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+
+Package: com.ntonia.scrollshotcc
+Architecture: iphoneos-arm64e
+Version: 2.1
+Section: 红尘琐事
+Maintainer: Ntonia
+Installed-Size: 2760
+Depends: mobilesubstrate, com.opa334.ccsupport, firmware (>= 15.0)
+Filename: debs/com.ntonia.scrollshotcc_2.1_iphoneos-arm64e.deb
+Size: 1323502
+MD5sum: 3b9976e1625354ce14d32e4fc51d7128
+SHA1: f12e615f2bac42b95308a93aba4dc8deede41b52
+SHA256: 298fcdd2641011a24dda32b88b2fd582948ef8d5c67a8b3961724b1ec029d02a
+SHA512: d1981868374af23f38c3818a0e431b61f95dfd2c909c04f100a684abaa5e011e26cfa1e176784c131d0c26790598925990b8460ce35d83cd24b3b5f1139ed5b6
+Description: 启动方式：URL链接、控制中心模块、实体按键，点击预览进入编辑界面，支持自定义调节长截图区域。
+Name: 滚动长截图
+Icon: https://raw.githubusercontent.com/ytj291148207-design/changjietu-CC/main/icons/ScrollshotCC-F.png
+Author: Ntonia
+
+Package: com.ntonia.zijiushenqi
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: 红尘琐事
+Maintainer: Ntonia
+Installed-Size: 512
+Depends: firmware (>= 15.0), firmware (<< 17.4), ellekit | mobilesubstrate (>= 0.9.7000)
+Filename: debs/com.ntonia.zijiushenqi_1.0.0_iphoneos-arm64e.deb
+Size: 359426
+MD5sum: 5811fe3a784668c81d69b4ab71e4e4aa
+SHA1: b58f1aaaef10842583b80e8ead70c75c78cfbbb9
+SHA256: 0ab13d1b852c9ee71ba4b618d7f083977fe012455eadc339f6bb40cd07da3341
+SHA512: 2ee6989e42684b275603cf3d33d96fe617c597e898aa151e96cf38724ffe3abbae018b8711e73335c2d9e78ac7ca7798c9ca196b4d7c5a442640d02668865e50
+Description: 音量➕与音量➖同时按住5秒进入安全模式进行自救
+Name: 自救神器
+Author: Ntonia
+Icon: https://github.com/Ntonia-ios/repo/blob/main/icon/自救神器.png
 
 Package: com.rain.rainmhz
 Architecture: iphoneos-arm64
@@ -7134,6 +7304,22 @@ Description: 在系统商店购买流程中调整兼容性信息，辅助获取�
 Name: AppBuyer
 Author: Junhong
 icon: https://huayuarc.github.io/icon/appstoretroller.png
+
+Package: im.mjh.pressd.roothide
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Section: 红尘琐事
+Maintainer: pressd
+Installed-Size: 388
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Filename: debs/im.mjh.pressd.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 75268
+MD5sum: 7af8f18892f6a11f6df1ccd786b0cce0
+SHA1: dfa7ec744dcac4fb350552419a65bd9379508cef
+SHA256: 3f5adad12b50d8a7b485a5dd2eb404c8db3ec28352b2c9a17359189f9c711f29
+SHA512: 72451bb5fbca41f065026316c4f698a19099e4bdf527c082c1115b49de0f0f6baa7976a049eccd6171d82bf29999d1fab626bbe27d7a2b6430552c43dde07e0f
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Name: pressd (Roothide)
 
 Package: iya.banana.hide2less.compat
 Architecture: iphoneos-arm64
