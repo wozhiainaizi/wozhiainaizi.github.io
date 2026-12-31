@@ -3896,12 +3896,12 @@ Maintainer: CyPwn
 Pre-Depends: rootless-compat(>= 0.9)
 Depends: mobilesubstrate (>= 0.9.5000), preferenceloader, com.opa334.ccsupport
 Conflicts: com.m4fn3.k2gecamen
-Filename: debs/K2gecamen_1.1.6k_arm64e.deb
-Size: 3470576
-MD5sum: 41f7f0dc8110deebefcf34f7cb00e4be
-SHA1: 7bed9165c67ee73cc806d2477f6be264ec82cdc8
-SHA256: 33c4c8972d755ab66b34fbb2b02d3302e8e887321d4265faeec982c095f4fe9e
-SHA512: 86afea9f0dd4dffa08342b389b559049bbd8fba3ae26689f12580b6790e8972fc76d3da14c81fc9acc5522ecbc28f92621085030c10bb1135be67e86713df1f9
+Filename: debs/K2gecamen_1.1.6k_lzma_arm64e.deb
+Size: 3471802
+MD5sum: ef910e9c013cecfeda514658f631c89b
+SHA1: 189a1e31a82d17aa46329fe6c0bba7373c2c7965
+SHA256: e24806c020a2321265be8689350d5cc3585123e4f86fd13e69aff3717323f9f9
+SHA512: f20ceac7c8f633b4bd503aeef18352d4b078a55ce269a158f2f8147f42872e94763115d0854ff10eb5ea4cff86e28ce2aa83f85d4b864b1b79808e7c7a69403d
 Description: Capture moments with photos, videos, and audio in the background with ease.
 Depiction: https://repo.cypwn.xyz/depiction/3727
 SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3727
