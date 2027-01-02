@@ -1395,6 +1395,24 @@ Description: TrollOpen 的越狱版本，支持 ios16 及以上，免费公开�
 Name: TrollOpen
 Author: Charlie Leung
 
+Package: com.charlieleung.trollopenjb
+Architecture: iphoneos-arm64e
+Version: 2.0.3
+Section: 本命法器
+Maintainer: 小菜 <xiaocai@local>
+Installed-Size: 2141
+Depends: ellekit, preferenceloader, com.opa334.altlist
+Filename: debs/com.charlieleung.trollopenjb_2.0.3_iphoneos-arm64e.deb
+Size: 548264
+MD5sum: cc8f26338a3415f61914e5ac64055388
+SHA1: b3cfd5ce40cb1ff1e88dae0075be7178dba64039
+SHA256: fbdab3a740160795f9cd5186acb16373bf96ead25b4fae86d84d0d63afd0ae0e
+SHA512: f6ab85231f63e9bb691b58f3e5c62109606a8611a6cefe6ae627e816af705a05a1f24caa40eff60ed6711ccc00c80c45eebbcbcbc0d28606f4b6c90880fee5cc
+Description: TrollOpen 的越狱版本，支持 ios16 及以上。
+Name: TrollOpen 分屏
+Author: 小菜
+Icon: https://axs66.github.io/pro/icon/trollopen.png
+
 Package: com.crctdd.memtrim
 Architecture: iphoneos-arm64e
 Version: 0.0.3
