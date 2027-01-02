@@ -16,6 +16,9 @@ if [ -f "$PREV_DIR/Packages" ]; then
   PREV_PACKAGES="$PREV_DIR/Packages" python3 scripts/apply-sections.py
 fi
 rm -rf "$PREV_DIR"
+# Release 只登记 Packages / Packages.gz；历史上残留的 Packages.bz2 会让客户端
+# 做哈希校验时找不到对应条目而报错，故每次重建都清除
+rm -f Packages.bz2
 gzip -9 -kf Packages
 gen_hashes(){ local alg="$1"; shift; local f; for f in "$@"; do [ -f "$f" ] || continue;
   local size; size=$(wc -c < "$f" | tr -d ' '); local h;
