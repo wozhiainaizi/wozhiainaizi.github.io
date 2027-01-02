@@ -6053,27 +6053,6 @@ Name: Picsew-cc模块
 Icon: https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a7/79/05/a7790535-af8f-e78e-1c0f-c9836af852f2/AppIcon-0-0-1x_U007epad-0-1-0-85-220.jpeg/512x512bb.jpg
 Author: Ntonia
 
-Package: com.ntonia.screenshottools
-Architecture: iphoneos-arm64e
-Version: 1.0.1+roothide
-Section: 红尘琐事
-Maintainer: Ntonia
-Installed-Size: 3492
-Depends: mobilesubstrate, preferenceloader, firmware (>= 15.0), firmware (<< 17.4)
-Recommends: com.opa334.ccsupport
-Conflicts: com.netskao.screenshottools
-Replaces: com.netskao.screenshottools
-Filename: debs/com.ntonia.screenshottools_1.0.1_roothide_iphoneos-arm64e.deb
-Size: 1805726
-MD5sum: 56329b2f44dae47125c0399b9c79b902
-SHA1: 186419717e937ea68dc8cab241700ab03009461c
-SHA256: 329eb98c7d805f6ca1fe042a67e8af8f64f349c7908ea69ddf84c842aeabf4c6
-SHA512: 7533ec17afa4482f623a0b4abe58feb9d678ebf07c049bb3cefbef3bbc2d8313049e9ca1f5d416fbdacd2cd5993e82fa711c54d6da6ff0e5a37468b4edf5bf45
-Description: 截图预览工具，有套壳、水印、编辑、拼图、长截图，录屏添加BGM等功能。作者Ntonia很懒，有问题反馈，有空再修复。
-Name: 截图工具
-Author: Ntonia
-Icon: https://raw.githubusercontent.com/ytj291148207-design/ScreenshotTools/screenshot-sidebyside-test/ScreenshotTools/icon.png
-
 Package: com.ntonia.scrollshotcc.global
 Architecture: iphoneos-arm64e
 Version: 2.1
